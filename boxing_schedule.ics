@@ -169,8 +169,9 @@ SUMMARY:Dallas Enforcers vs. Boston Butchers [Stream: YouTube]
 UID:20260719-dallas-enforcers-vs-boston-butchers-20260719@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Salle des Étoiles\, Monte Carlo\, Monaco\nTelevised on: DAZN\nStart: time TBC\nMain Event: Michel Soro vs. George Liddard (12-round bout\, middleweights)\nUndercard:\n  * Josh Padley vs. Moussa Gholam (12-round bout\, vacant WBA interim junior lightweight championship at stake)\n  * David Adeleye vs. TBA (10-round bout\, heavyweights)\n  * Leo Atang vs. TBA (6-round bout\, heavyweights)\n  * Ishmael Davis vs. Junaid Boston (10-round bout\, junior middleweights)\nSource: BoxingNews24.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Salle des Étoiles\, Monte Carlo\, Monaco\nTelevised on: DAZN\nStart: 12:00 PM CT\nMain Event: Michel Soro vs. George Liddard (12-round bout\, middleweights)\nUndercard:\n  * Josh Padley vs. Moussa Gholam (12-round bout\, vacant WBA interim junior lightweight championship at stake)\n  * David Adeleye vs. TBA (10-round bout\, heavyweights)\n  * Leo Atang vs. TBA (6-round bout\, heavyweights)\n  * Ishmael Davis vs. Junaid Boston (10-round bout\, junior middleweights)\nSource: BoxingNews24.com
+DTEND:20261212T230000Z
+DTSTART:20261212T180000Z
 SUMMARY:Michel Soro vs. George Liddard [TV: DAZN]
 UID:20261212-michel-soro-george-liddard@boxing-calendar
 END:VEVENT
@@ -366,6 +367,13 @@ DTEND:20270110T000000Z
 DTSTART:20270109T190000Z
 SUMMARY:Ryan Garner vs. James “Jazza” Dickens [TV: DAZN]
 UID:20270109-ryan-garner-james-jazza-dickens@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: 01:00 PM CT\nMain Event: Tatiana Perez vs. Yairineth Altuve (Women'S Light Flyweight\, Vacant WBC Silver Women's Light Flyweight)\nUndercard:\n  * Shona Larkman vs. Angie Paola Rocha (Women'S Heavyweight\, Vacant WBC International Women's Heavyweight)\nSource: FightNews.com
+DTEND:20261212T000000Z
+DTSTART:20261211T190000Z
+SUMMARY:Tatiana Perez vs Yamileth Altuve
+UID:20261211-tatiana-perez-yairineth-altuve@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, June 26\, 2026\nLocation: FTL War Memorial Auditorium\, 800 NE 8th St\, Fort Lauderdale\, FL 33304\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -693,13 +701,6 @@ SUMMARY:Phoenix Fury vs. Houston Hitmen [Stream: YouTube]
 UID:20260607-phoenix-fury-vs-houston-hitmen-20260607@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: 01:00 PM CT\nMain Event: Tatiana Perez vs. Yamileth Altuve (Women'S Light Flyweight\, Vacant WBC Silver Women's Light Flyweight)\nUndercard:\n  * Shona Larkman vs. Angie Paola Rocha (Women'S Heavyweight\, Vacant WBC International Women's Heavyweight)\nSource: FightNews.com
-DTEND:20261212T000000Z
-DTSTART:20261211T190000Z
-SUMMARY:Tatiana Perez vs Yamileth Altuve
-UID:20261211-tatiana-perez-yamileth-altuve@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, July 17\, 2026\nLocation: We-Ko-Pa Casino Resort\, 10438 Wekopa Way\, Fort McDowell\, AZ 85264\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260718T050000Z
 DTSTART:20260718T000000Z
@@ -721,7 +722,7 @@ SUMMARY:Philadelphia Smoke vs. Miami Assassins [Stream: YouTube]
 UID:20260830-philadelphia-smoke-vs-miami-assassins-20260830@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Sunday\, December 06\, 2026\nLocation: London\nTelevised on: DAZN\nStart: 01:00 PM CT\nMain Event: Megan Redstall vs. Lauryne Brankaer (10-round bout\, female flyweights)\nUndercard:\n  * Shona Whitwell vs. Amy Andrew (10-round bout\, female featherweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DESCRIPTION:Date: Sunday\, December 06\, 2026\nLocation: London\nTelevised on: DAZN\nStart: 01:00 PM CT\nMain Event: Megan Redstall vs. Lauryne Brankaer (10-round bout\, female flyweights)\nUndercard:\n  * Shona Whitwell vs. Amy Andrew (10-round bout\, female featherweights)\nSource: BoxingNews24.com
 DTEND:20261207T000000Z
 DTSTART:20261206T190000Z
 SUMMARY:Megan Redstall vs. Lauryne Brankaer [TV: DAZN]
