@@ -59,12 +59,6 @@ SUMMARY:Juan David Cuervo vs. TBA [TV: DAZN]
 UID:20261210-juan-david-cuervo-tba@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DESCRIPTION:Date: Wednesday\, December 16\, 2026\nLocation: Bishkek\, Kyrgyzstan\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Nurbek Valizhonov vs. Chandru G (Cruiserweight\, IBF Asia Oceania Cruiserweight)\nSource: FightNews.com
-SUMMARY:Nurbek Valizhonov vs Chandru G
-UID:20261216-nurbek-valizhonov-chandru-g@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, April 18\, 2026\nLocation: Curtis Culwell Center\, 4999 Naaman Forest Blvd\, Garland\, TX 75040\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260419T050000Z
 DTSTART:20260419T000000Z
@@ -100,20 +94,6 @@ SUMMARY:Philadelphia Smoke vs. Miami Assassins [Stream: YouTube]
 UID:20260517-philadelphia-smoke-vs-miami-assassins-20260517@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, November 20\, 2026\nLocation: Fantasy Springs Resort Casino\, California\nStart: 07:00 PM CT\nResults:\n  Gabriela Fundora DEF. Jasmina Zapotoczna - Unanimous Decision\n  Amari Jones DEF. DeAundre Pettus - KO In Round 8\nSource: BoxingScene.com
-DTEND:20261121T060000Z
-DTSTART:20261121T010000Z
-SUMMARY:Gabriela Fundora DEF. Jasmina Zapotoczna
-UID:20261120-gabriela-fundora-vs-jasmina-zapotoczna@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: W Dubai – The Palm\, Dubai\, Dubai\, United Arab Emirates\nTelevised on: not announced yet\nStart: 08:00 AM CT\nMain Event: Alan Graves vs. Patricio Lopez Moreno (Middleweight\, WBA Gold Middleweight)\nSource: FightNews.com
-DTEND:20261211T190000Z
-DTSTART:20261211T140000Z
-SUMMARY:FightGecko Combat Series 4: Alan Graves vs Patricio Lopez Moreno
-UID:20261211-alan-graves-patricio-lopez-moreno@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, May 08\, 2026\nLocation: FTL War Memorial Auditorium\, 800 NE 8th St\, Fort Lauderdale\, FL 33304\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260509T050000Z
 DTSTART:20260509T000000Z
@@ -128,6 +108,13 @@ SUMMARY:Philadelphia Smoke vs. San Antonio Snipers [Stream: YouTube]
 UID:20260712-philadelphia-smoke-vs-san-antonio-snipers-20260712@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: W Dubai – The Palm\, Dubai\, Dubai\, United Arab Emirates\nTelevised on: not announced yet\nStart: 08:00 AM CT\nMain Event: Alan Graves vs. Patricio Lopez Moreno (Middleweight\, WBA Gold Middleweight)\nSource: FightNews.com
+DTEND:20261211T190000Z
+DTSTART:20261211T140000Z
+SUMMARY:FightGecko Combat Series 4: Alan Graves vs Patricio Lopez Moreno
+UID:20261211-alan-graves-patricio-lopez-moreno@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, June 27\, 2026\nLocation: Thunder Studios\, 20434 S Santa Fe Ave\, Long Beach\, CA 90810\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260628T050000Z
 DTSTART:20260628T000000Z
@@ -139,20 +126,6 @@ DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Hilton Brighton Metropole\, Brighton\, East Sussex\, United Kingdom\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Harvey Dykes vs. Ross McGuigan\nUndercard:\n  * Michael McKinson vs. Cheikh Diop\n  * Liam Forrest vs. Robbie Chapman\n  * Jade Smith vs. Antonella Shirley Molina\n  * Sher Khan vs. Jacob Marrer\n  * Tom Simmons vs. Nazeer Khan\n  * Seifeddine Timoumi vs. Billy Gayles\n  * Harrison Barker vs. Jose Aguirre\nSource: FightNews.com
 SUMMARY:Brighton Rising: Harvey Dykes vs Ross McGuigan
 UID:20261212-harvey-dykes-ross-mcguigan@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, November 07\, 2026\nLocation: Copper Box Arena\, London\, England\, U.K.\nNetwork: Paramount+\nStart: 01:00 PM CT\nResults:\n  Cheavon Clarke DEF. Chris Billam-Smith - TKO In Round 7\n  Denzel Bentley DEF. Shane Mosley Jr. - Unanimous Decision\n  Da’Mazion Vanhouter DEF. Ivan Balaz - TKO In Round 1\n  Sam Hickey DEF. Amaury Massenaux - TKO In Round 5\n  Kayla Allen DEF. Julia Igel - Won on points\, 58-56.\n  Lucas Roehrig DEF. Connal McDonald - TKO In Round 7\n  Umar Dzambekov DEF. Zach Parker - KO In Round 4\n  Vinnie Kemp DEF. Liam McElhinney - TKO In Round 1\n  Masood Abdulah DEF. Adan Palma - Unanimous Decision\nSource: BoxingScene.com
-DTEND:20261108T000000Z
-DTSTART:20261107T190000Z
-SUMMARY:Zuffa Boxing 12: Cheavon Clarke DEF. Chris Billam-Smith
-UID:20261107-chris-billam-smith-vs-cheavon-clarke@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, November 14\, 2026\nLocation: Dignity Health Sports Park\, California\nStart: 06:30 PM CT\nResults:\n  Darius Fulghum DEF. Diego Pacheco - Unanimous Decision\n  David Adeleye DEF. Alexander Flores - Unanimous Decision\n  Charlie Sheehy DEF. Jose Matias Romero - Unanimous Decision\n  Frank Espinoza DEF. Abisai Torres Diaz - KO In Round 2\n  Anthony Olascuaga DEF. Yuberjen Martinez - Unanimous Decision\n  Nishant Dev DEF. Sona Akale - KO In Round 3\nSource: BoxingScene.com
-DTEND:20261115T053000Z
-DTSTART:20261115T003000Z
-SUMMARY:Darius Fulghum DEF. Diego Pacheco
-UID:20261114-diego-pacheco-vs-darius-fulghum@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Dubai\, United Arab Emirates\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Jake Paul vs. Cedric Doumbe (8-round bout\, cruiserweights)\nSource: BoxingNews24.com
@@ -183,6 +156,13 @@ SUMMARY:Jaron Ennis vs. Josh Kelly [TV: DAZN]
 UID:20270227-jaron-ennis-josh-kelly@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Auditorio de Tijuana\, Tijuana\, Baja California\, Mexico\nTelevised on: not announced yet\nStart: 08:00 PM CT\nMain Event: Yamileth Mercado vs. Ana Miramon Villalva (Women'S Bantamweight\, 10 rounds\, WBC Silver Women's Bantamweight)\nUndercard:\n  * Alexis Silva vs. Luis De La Mora (Super Flyweight\, 8 rounds)\n  * Fernando Quiroz Perez vs. Arnulfo Salvador (Super Flyweight\, 8 rounds)\n  * Yahir Frank vs. Modesto Antonio Lopez (Super Flyweight\, 8 rounds)\n  * Jose Daniel Morales vs. Omar Israel Ek Ku (Featherweight\, 6 rounds)\nSource: FightNews.com
+DTEND:20261213T070000Z
+DTSTART:20261213T020000Z
+SUMMARY:Tierra de Victorias: Yamileth Mercado vs Ana Miramon Villalva
+UID:20261212-yamileth-mercado-ana-miramon-villalva@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, June 13\, 2026\nLocation: Roadrunner Boston\, 89 Guest St\, Boston\, MA 02135\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260614T050000Z
 DTSTART:20260614T000000Z
@@ -202,12 +182,6 @@ DTEND:20260525T050000Z
 DTSTART:20260525T000000Z
 SUMMARY:LA Elite vs. Phoenix Fury [Stream: YouTube]
 UID:20260524-la-elite-vs-phoenix-fury-20260524@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-DESCRIPTION:Date: Thursday\, December 17\, 2026\nLocation: Tijuana\, Baja California\, Mexico\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Yamileth Mercado vs. Ana Miramon Villalva (Women'S Bantamweight\, WBC Silver Women's Bantamweight)\nSource: FightNews.com
-SUMMARY:Yamileth Mercado vs Ana Miramon Villalva
-UID:20261217-yamileth-mercado-ana-miramon-villalva@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, May 16\, 2026\nLocation: The Met Philadelphia\, 858 N Broad St\, Philadelphia\, PA 19130\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -231,20 +205,6 @@ SUMMARY:Phoenix Fury vs. Atlanta Attack [Stream: YouTube]
 UID:20260620-phoenix-fury-vs-atlanta-attack-20260620@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, November 13\, 2026\nLocation: El Paso County Coliseum\, Texas\nStart: 07:00 PM CT\nResults:\n  Jose Nunez DEF. Bryan Flores - Unanimous Decision\n  Tsendbaatar Erdenebat DEF. Muhammadkhuja Yaqubov - Unanimous Decision\n  Ruben Aguilar DEF. Guido Schramm - TKO In Round 3\n  Elijah Flores DEF. Axl Melendez Salgado - Unanimous Decision\nSource: BoxingScene.com
-DTEND:20261114T060000Z
-DTSTART:20261114T010000Z
-SUMMARY:Jose Nunez DEF. Bryan Flores
-UID:20261113-bryan-flores-vs-jose-nunez@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, November 28\, 2026\nLocation: Merkur Spiel-Arena\nStart: 12:00 PM CT\nResults:\n  Agit Kabayel DEF. Nelson Hysa - TKO In Round 2\n  Serkay Comart DEF. Willi Knorpp - TKO In Round 4\n  Granit Shala DEF. Gunnar Kolbeinn Kristinsson - KO In Round 8\n  Gleb Bakshi DEF. Serhat Parlak - Unanimous Decision\n  Simon Zachenhuber DEF. Alexander Rigas - TKO In Round 7\n  Aloys Youmbi DEF. Artur Mann - TKO In Round 9\n  Daniel Baer DEF. Arman Khudoyan - Unanimous Decision\n  Charlie Senior DEF. James Chereji - Unanimous Decision\n  Kevin Saszik DEF. Patrick Korte - TKO In Round 2\n  Arbnor Jashari DEF. Yoel Rivas Perez - KO In Round 2\n  Max Schultz DEF. Ozan Karadogan - TKO In Round 4\n  Ayman Oudriss DEF. Antonio Fechner - Majority Decision\nSource: BoxingScene.com
-DTEND:20261128T230000Z
-DTSTART:20261128T180000Z
-SUMMARY:Agit Kabayel DEF. Nelson Hysa
-UID:20261128-agit-kabayel-vs-nelson-hysa@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: Bilbao\, Spain\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Jokin Garcia vs. Laid Douadi (12-round bout\, Euopean lightweight championship held by Garcia)\nSource: BoxingNews24.com
 DTEND:20261220T080000Z
 DTSTART:20261220T030000Z
@@ -259,25 +219,11 @@ SUMMARY:Caroline Dubois vs. Stephanie Han [TV: ESPN+]
 UID:20270220-caroline-dubois-stephanie-han@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, November 14\, 2026\nLocation: The Venue\, Riyadh\, Saudi Arabia\nNetwork: Paramount+\nStart: 10:00 AM CT\nResults:\n  Carlos Adames DEF. Gerome Warburton - Unanimous Decision\n  Jason Moloney DEF. Andres Teran - Unanimous Decision\n  Bruno Surace DEF. Kamil Bednarek - Unanimous Decision\n  Dariial Kuchmenov DEF. Ivan Ortiz - Split Decision\n  Alexander Castro DEF. Radzhab Butaev - Majority Decision\nSource: BoxingScene.com
-DTEND:20261114T210000Z
-DTSTART:20261114T160000Z
-SUMMARY:Zuffa Boxing 13: Carlos Adames DEF. Gerome Warburton
-UID:20261114-carlos-adames-vs-gerome-warburton@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, January 23\, 2027\nLocation: Horsens\, Denmark\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Janibek Alimkhanuly vs. Jacob Bank (12-round bout\, vacant WBO super middleweight championship at stake)\nSource: BoxingNews24.com
 DTEND:20270124T080000Z
 DTSTART:20270124T030000Z
 SUMMARY:Janibek Alimkhanuly vs. Jacob Bank
 UID:20270123-janibek-alimkhanuly-jacob-bank@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: The Venue Riyadh Season\nNetwork: Paramount+\nStart: 09:00 PM CT\nResults:\n  Aaron McKenna DEF. Jevgenijs Aleksejevs - Unanimous Decision\n  Vladyslav Sirenko DEF. Charles Martin - Unanimous Decision\n  Andrew Tabiti DEF. Jack Massey - Unanimous Decision\n  Zak Chelli DEF. Jesse Hart - Split Decision\nSource: BoxingScene.com
-DTEND:20261205T080000Z
-DTSTART:20261205T030000Z
-SUMMARY:Zuffa Boxing 14: Aaron McKenna DEF. Jevgenijs Aleksejevs
-UID:20261204-aaron-mckenna-vs-jevgenijs-aleksejevs@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, February 13\, 2027\nLocation: TBA\nTelevised on: DAZN\nStart: time TBC\nMain Event: Vasiliy Lomachenko vs. Charly Suarez (12-round bout\, junior lightweights)\nSource: BoxingNews24.com
@@ -292,13 +238,6 @@ DTEND:20260418T050000Z
 DTSTART:20260418T000000Z
 SUMMARY:Nashville Smash vs. Phoenix Fury [Stream: YouTube]
 UID:20260417-nashville-smash-vs-phoenix-fury-20260417@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, November 07\, 2026\nLocation: AO Arena\nStart: 01:00 PM CT\nResults:\n  Willy Hutchinson DEF. Joshua Buatsi - Unanimous Decision\n  Jack Rafferty DEF. Hovhannes Martirosyan - Unanimous Decision\n  Gully Powar DEF. Zak Miller - Unanimous Technical Decision\n  Brad Rea DEF. Ezra Taylor - TKO In Round 2\n  John Joe Carrigan DEF. Cheikh Diop - KO In Round 4\nSource: BoxingScene.com
-DTEND:20261108T000000Z
-DTSTART:20261107T190000Z
-SUMMARY:Willy Hutchinson DEF. Joshua Buatsi
-UID:20261107-joshua-buatsi-vs-willy-hutchinson-2@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, May 02\, 2026\nLocation: Sheraton Philadelphia Downtown - Liberty Ballroom\, 201 N 17th St\, Philadelphia\, PA 19103\, Philadelphia\, PA 19103\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -320,13 +259,6 @@ DTEND:20261215T233000Z
 DTSTART:20261215T183000Z
 SUMMARY:She's Back: Imane Khelif vs Elsa Hemat
 UID:20261215-imane-khelif-elsa-hemat@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: Desert Diamond Arena\, Arizona\nStart: 07:00 PM CT\nResults:\n  David Benavidez DEF. Michal Cieslak - TKO In Round 3\n  Vergil Ortiz Jr. DEF. Brian Mendoza - Majority Decision\n  Emiliano Vargas DEF. Omar Juarez - Split Decision\n  Nikita Tszyu DEF. Roberto Valenzuela Jr. - Unanimous Decision\n  Marco Romero DEF. Cruse Stewart - KO In Round 1\n  Elijah Garcia DEF. Thomas O'Toole - TKO In Round 5\n  Luis Reynaldo Nunez DEF. Toshiki Shimomachi - Unanimous Decision\nSource: BoxingScene.com
-DTEND:20261206T060000Z
-DTSTART:20261206T010000Z
-SUMMARY:David Benavidez DEF. Michal Cieslak
-UID:20261205-david-benavidez-vs-micha-cie-lak@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, June 14\, 2026\nLocation: FTL War Memorial Auditorium\, 800 NE 8th St\, Fort Lauderdale\, FL 33304\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -369,7 +301,7 @@ SUMMARY:Ryan Garner vs. James “Jazza” Dickens [TV: DAZN]
 UID:20270109-ryan-garner-james-jazza-dickens@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: 01:00 PM CT\nMain Event: Tatiana Perez vs. Yairineth Altuve (Women'S Light Flyweight\, Vacant WBC Silver Women's Light Flyweight)\nUndercard:\n  * Shona Larkman vs. Angie Paola Rocha (Women'S Heavyweight\, Vacant WBC International Women's Heavyweight)\nSource: FightNews.com
+DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: 01:00 PM CT\nMain Event: Tatiana Perez vs. Yairineth Altuve (Women'S Light Flyweight\, Vacant WBC Silver Women's Light Flyweight)\nUndercard:\n  * Shona Larkman vs. Angie Paola Rocha (Women'S Heavyweight\, Vacant WBC International Women's Heavyweight)\n  * Ana Acevedo vs. Laia Pujol (Women'S Flyweight\, 10 rounds\, Vacant Spanish Women's Flyweight)\n  * Nassime Santiago vs. Jesus Laso (Welterweight\, 8 rounds)\nSource: FightNews.com
 DTEND:20261212T000000Z
 DTSTART:20261211T190000Z
 SUMMARY:Tatiana Perez vs Yamileth Altuve
@@ -432,13 +364,6 @@ SUMMARY:Houston Hitmen vs. San Antonio Snipers [Stream: YouTube]
 UID:20260322-houston-hitmen-vs-san-antonio-snipers-20260322@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, November 07\, 2026\nLocation: Ülker Arena\nStart: 12:30 PM CT\nResults:\n  Mourad Aliev DEF. Umut Camkiran - Unanimous Decision\n  Luis Vela DEF. Fuad Tarverdi - TKO In Round 8\nSource: BoxingScene.com
-DTEND:20261107T233000Z
-DTSTART:20261107T183000Z
-SUMMARY:Mourad Aliev DEF. Umut Camkiran
-UID:20261107-mourad-aliev-vs-umut-amk-ran@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, May 10\, 2026\nLocation: Shriners\, 400 Ponce De Leon Ave NE\, Atlanta\, GA 30308\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260511T050000Z
 DTSTART:20260511T000000Z
@@ -453,25 +378,11 @@ SUMMARY:San Antonio Snipers vs. Phoenix Fury [Stream: YouTube]
 UID:20260801-san-antonio-snipers-vs-phoenix-fury-20260801@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Coca-Cola Arena\nTelevised on: not announced yet\nStart: 08:00 AM CT\nSource: BoxingScene.com
-DTEND:20261224T190000Z
-DTSTART:20261224T140000Z
-SUMMARY:Jake Paul vs. Cédric Doumbé
-UID:20261224-jake-paul-vs-c-dric-doumb@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, April 11\, 2026\nLocation: Harrah's Philadelphia Casino\, 777 Harrah's Blvd\, Chester\, PA 19013\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260412T050000Z
 DTSTART:20260412T000000Z
 SUMMARY:Las Vegas Hustle vs. Philadelphia Smoke [Stream: YouTube]
 UID:20260411-las-vegas-hustle-vs-philadelphia-smoke-20260411@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: Copper Box Arena\nStart: 01:00 PM CT\nResults:\n  Adam Azim DEF. Gabriel Valenzuela - Unanimous Decision\n  Francesca Hennessy DEF. Johanna Wonyou - Unanimous Decision\n  Frazer Clarke DEF. Dan Garber - KO In Round 2\n  Elliot Whale DEF. Bobby Faulkner - Unanimous Decision\nSource: BoxingScene.com
-DTEND:20261205T000000Z
-DTSTART:20261204T190000Z
-SUMMARY:Adam Azim DEF. Gabriel Valenzuela
-UID:20261204-adam-azim-vs-gabriel-valenzuela@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Gold Coast\, Australia\nTelevised on: DAZN\nStart: 06:00 PM CT\nMain Event: Erislandy Lara vs. Tim Tszyu (12-round bout\, WBA middleweight championship held by Lara)\nUndercard:\n  * Jermell Charlo vs. Brock Jarvis (10-round bout\, middleweights)\n  * Elnur Samedov vs. Liam Wilson (12-round bout\, WBA “regular” junior lightweight championship held by Samedov)\n  * Callum Peters vs. Saulo Morales Saldivar (10-round bout\, middleweights)\n  * Demsey McKean vs. TBA\n  * 10\, rounds\, heavyweights\n  * Kirra Ruston vs. Sanderson Diaz (10-round bout\, light heavyweights)\n  * Who wins the main event?\n  * Pick your winner ↗\nSource: BoxingNews24.com
@@ -481,18 +392,11 @@ SUMMARY:Erislandy Lara vs. Tim Tszyu [TV: DAZN]
 UID:20261212-erislandy-lara-tim-tszyu@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, October 31\, 2026\nLocation: Kingdom Arena\nStart: 12:00 PM CT\nResults:\n  Saul "Canelo" Alvarez DEF. Christian Mbilli - Unanimous Decision\n  Jaime Munguia DEF. Nikita Zon - Unanimous Decision\n  Rafael Espinoza DEF. Ricardo Blandon - TKO In Round 3\n  Carl Jammes Martin DEF. Alan David Picasso - Split Decision\n  Emiliano Rojo DEF. Flavius Biea - TKO In Round 4\n  Sultan Almohammed DEF. Erick Jahir Urvina Villegas - Unanimous Decision\n  Reito Tsutsumi DEF. Raymundo Rojas Garcia - TKO In Round 2\n  Bek Nurmaganbet DEF. Marcos Vazquez - Knockout\nSource: BoxingScene.com
-DTEND:20261031T220000Z
-DTSTART:20261031T170000Z
-SUMMARY:Saul "Canelo" Alvarez DEF. Christian Mbilli
-UID:20261031-alvarez-vs-mbilli@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: Coliseo Ruben Rodriguez\nStart: 07:00 PM CT\nResults:\n  Stephanie Pineiro DEF. Litzy Vazquez - Unanimous Decision\nSource: BoxingScene.com
-DTEND:20261206T060000Z
-DTSTART:20261206T010000Z
-SUMMARY:Stephanie Pineiro DEF. Litzy Vazquez
-UID:20261205-litzy-vazquez-vs-stephanie-pineiro@boxing-calendar
+DESCRIPTION:Date: Wednesday\, December 16\, 2026\nLocation: 4Ways Farmers Market\, Johannesburg\, Gauteng\, South Africa\nTelevised on: not announced yet\nStart: 09:00 AM CT\nMain Event: Saarah Karriem vs. Samkelo Mbambo (Women'S Super Featherweight\, 8 rounds\, Vacant WBC Youth Women's Super Featherweight)\nUndercard:\n  * Mayamiko Mozland vs. Merven Nguno (8 rounds)\nSource: FightNews.com
+DTEND:20261216T200000Z
+DTSTART:20261216T150000Z
+SUMMARY:One Nation: Saarah Karriem vs Samkelo Mbambo
+UID:20261216-saarah-karriem-samkelo-mbambo@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, May 01\, 2026\nLocation: FTL War Memorial Auditorium\, 800 NE 8th St\, Fort Lauderdale\, FL 33304\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -530,13 +434,6 @@ SUMMARY:Boston Butchers vs. NYC Attitude [Stream: YouTube]
 UID:20260424-boston-butchers-vs-nyc-attitude-20260424@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Sunday\, November 08\, 2026\nLocation: College Park Center\, Texas\nStart: 07:30 PM CT\nResults:\n  Alycia Baumgardner DEF. Elif Nur Turhan - Unanimous Decision\n  Ramla Ali DEF. Mikiah Kreps - Split Decision\n  Skye Nicolson DEF. Miyo Yoshida - Unanimous Decision\n  Irma Garcia DEF. Nataly Delgado - Unanimous Decision\n  Albina Moldazhanova DEF. Kirstie Bavington - KO In Round 4\n  Fernando Garcia DEF. Alexander Castellano - Unanimous Decision\n  Nayeli Rodriguez DEF. Natalie Dove - Split Decision\n  Javier Guerrero DEF. Aiden Anderson - TKO In Round 2\n  Jocelyn Camarillo DEF. Nazarena Serra - Unanimous Decision\nSource: BoxingScene.com
-DTEND:20261109T063000Z
-DTSTART:20261109T013000Z
-SUMMARY:Alycia Baumgardner DEF. Elif Nur Turhan
-UID:20261108-elif-nur-turhan-vs-alycia-baumgardner@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Ginásio Municipal Gualberto Moreira\, Sorocaba\, São Paulo\, Brazil\nTelevised on: not announced yet\nStart: 01:00 PM CT\nMain Event: Bruno Cesar de Paula vs. Luis Ernesto Rueda (Super Middleweight\, WBA Fedelatin Super Middleweight)\nUndercard:\n  * Michel Soares da Silva vs. Carlos Jose Vallecillo (Super Middleweight\, WBA Fedebol Super Middleweight)\nSource: FightNews.com
 DTEND:20261213T000000Z
 DTSTART:20261212T190000Z
@@ -565,16 +462,17 @@ SUMMARY:LA Elite vs. Las Vegas Hustle [Stream: YouTube]
 UID:20260321-la-elite-vs-las-vegas-hustle-20260321@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-DESCRIPTION:Date: Tuesday\, December 15\, 2026\nLocation: Johannesburg\, Gauteng\, South Africa\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Saarah Karriem vs. Samkelo Mbambo (Women'S Super Featherweight\, 8 rounds\, Vacant WBC Youth Women's Super Featherweight)\nSource: FightNews.com
-SUMMARY:Saarah Karriem vs Samkelo Mbambo
-UID:20261215-saarah-karriem-samkelo-mbambo@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
 DESCRIPTION:Date: Friday\, December 18\, 2026\nLocation: Laboma Beach Resort\, Accra\, Greater Accra\, Ghana\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Michael Abban vs. Joseph Akai Nettey (Super Flyweight\, 10 rounds\, WBA Africa Super Flyweight)\nSource: FightNews.com
 SUMMARY:Michael Abban vs Joseph Akai Nettey
 UID:20261218-michael-abban-joseph-akai-nettey@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Coca-Cola Arena\, Dubai\, Dubai\, United Arab Emirates\nTelevised on: Prime Video PPV (United States)\, DAZN PPV (United States)\nStart: 08:00 AM CT\nMain Event: Jake Paul vs. Cédric Doumbé (Cruiserweight\, 8 rounds)\nUndercard:\n  * Chantelle Cameron vs. Mikaela Mayer (Women'S Super Welterweight\, 10 rounds\, WBA Women's Super Welterweight\, WBC Women's Super Welterweight\, WBO Women's Super Welterweight)\n  * Alistair Overeem vs. Jimi Manuwa (Heavyweight\, 6 rounds)\n  * Jahmal Harvey vs. Craig Morgan (Lightweight\, 8 rounds)\n  * Yokasta Valle vs. Brook Sibrian (Women'S Strawweight\, WBC Women's Strawweight)\nSource: FightNews.com
+DTEND:20261224T190000Z
+DTSTART:20261224T140000Z
+SUMMARY:Jake Paul vs Cédric Doumbé [TV: Prime Video PPV (United States)\, DAZN PPV (United States)]
+UID:20261224-jake-paul-c-dric-doumb@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261210
@@ -597,7 +495,7 @@ SUMMARY:Miami Assassins vs. Dallas Enforcers [Stream: YouTube]
 UID:20260328-miami-assassins-vs-dallas-enforcers-20260328@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 18\, 2026\nLocation: Burbank Marriott Event Center\, Burbank\, California\, United States\nTelevised on: not announced yet\nStart: 08:00 PM CT\nMain Event: Ernesto Mercado vs. Alberto Cortez (Super Lightweight\, WBC Silver Super Lightweight (vacant))\nSource: FightNews.com
+DESCRIPTION:Date: Friday\, December 18\, 2026\nLocation: Burbank Marriott Event Center\, Burbank\, California\, United States\nTelevised on: not announced yet\nStart: 08:00 PM CT\nMain Event: Ernesto Mercado vs. Alberto Cortez (Super Lightweight\, WBC Silver Super Lightweight (vacant))\nUndercard:\n  * Eduardo Diaz vs. Juan Antonio Llanes\n  * Pedro Valencia vs. Donovan Estrella\n  * Julian Montalvo vs. Frankie Sanchez Jr\n  * Cristopher Santiago Salinas vs. Angelo Ramos\n  * Antonio Arellano vs. Carlos Davila Villalobos\n  * Daniel Mercado vs. Isaiah Vasconcellos\nSource: FightNews.com
 DTEND:20261219T070000Z
 DTSTART:20261219T020000Z
 SUMMARY:Valley Fight Night: Ernesto Mercado vs Alberto Cortez
@@ -660,11 +558,11 @@ SUMMARY:Nashville Smash vs. Atlanta Attack [Stream: YouTube]
 UID:20260612-nashville-smash-vs-atlanta-attack-20260612@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: The Halls\nStart: 09:00 PM CT\nResults:\n  Conah Walker DEF. Alexis Rocha - KO In Round 2\n  Tiah-Mai Ayton DEF. Tori-Ellis Willetts - TKO In Round 10\n  Louie Ward DEF. James Francis - TKO In Round 4\n  Harley Burrows DEF. Giulio Fiorillo - TKO In Round 2\n  William Crolla DEF. Billy Stanbury - TKO In Round 2\n  Galal Yafai DEF. Eduardo Ajito - TKO In Round 5\nSource: BoxingScene.com
-DTEND:20261206T080000Z
-DTSTART:20261206T030000Z
-SUMMARY:Conah Walker DEF. Alexis Rocha
-UID:20261205-conah-walker-vs-alexis-rocha@boxing-calendar
+DESCRIPTION:Date: Thursday\, December 17\, 2026\nLocation: Jashtyk Arena\, Bishkek\, Kyrgyzstan\nTelevised on: not announced yet\nStart: 04:00 AM CT\nMain Event: Nurbek Valizhonov vs. Chandru G (Cruiserweight\, IBF Asia Oceania Cruiserweight)\nSource: FightNews.com
+DTEND:20261217T150000Z
+DTSTART:20261217T100000Z
+SUMMARY:MUUN Boxing Promotion: Nurbek Valizhonov vs Chandru G
+UID:20261217-nurbek-valizhonov-chandru-g@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, April 19\, 2026\nLocation: Georgia International Convention Center\, 2000 Convention Center Concourse\, College Park\, GA 30337\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
