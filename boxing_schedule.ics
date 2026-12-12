@@ -11,7 +11,7 @@ SUMMARY:William Zepeda vs. Jadier Herrera [TV: DAZN]
 UID:20270313-william-zepeda-jadier-herrera@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Hamble Sports Complex\, Southampton\, Hampshire\, United Kingdom\nTelevised on: not announced yet\nStart: 11:00 AM CT\nMain Event: Lloyd Farrington vs. TBA\nUndercard:\n  * Daniel Salmon vs. Conner Kerr\n  * Younes Baati vs. Nathan Darby\n  * Tyler-Jae Wells vs. Karl Sampson\n  * Oliver-Rae Wells vs. Mark Butler\n  * Cian Reddy vs. Dale Arrowsmith\n  * Qasim Kayani vs. Owen Durnan\nSource: FightNews.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Hamble Sports Complex\, Southampton\, Hampshire\, United Kingdom\nTelevised on: not announced yet\nStart: 11:00 AM CT\nMain Event: Lloyd Farrington vs. TBA\nUndercard:\n  * Daniel Salmon vs. Conner Kerr\n  * Younes Baati vs. Nathan Darby (Welterweight)\n  * Tyler-Jae Wells vs. Karl Sampson\n  * Oliver-Rae Wells vs. Mark Butler (Featherweight)\n  * Cian Reddy vs. Dale Arrowsmith\n  * Qasim Kayani vs. Owen Durnan (Welterweight)\nSource: FightNews.com
 DTEND:20261212T220000Z
 DTSTART:20261212T170000Z
 SUMMARY:A Christmas Cracker: Lloyd Farrington vs TBA
@@ -39,7 +39,7 @@ SUMMARY:Devin Haney vs. Liam Paro [TV: DAZN (PPV)]
 UID:20261219-devin-haney-liam-paro@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Adelphi Hotel\, Liverpool\, Merseyside\, United Kingdom\nTelevised on: not announced yet\nStart: 12:30 PM CT\nMain Event: Letjani Dube vs. Jake Dodd (Flyweight\, BBBofC Central Area Flyweight (vacant))\nUndercard:\n  * Kildare Ward vs. TBA\n  * Ryan Dickens vs. Ivan Trofimovich\n  * Nathan Quarless vs. TBA\n  * Joe Tyers vs. TBA\n  * Kane Sullivan vs. Michael Mooney\n  * Cory Jones vs. Nabil Ahmed\nSource: FightNews.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Adelphi Hotel\, Liverpool\, Merseyside\, United Kingdom\nTelevised on: not announced yet\nStart: 12:30 PM CT\nMain Event: Letjani Dube vs. Jake Dodd (Flyweight\, 10 rounds\, BBBofC Central Area Flyweight (vacant))\nUndercard:\n  * Kildare Ward vs. Fernando Joaquin Valdez (Featherweight\, 6 rounds)\n  * Ryan Dickens vs. Ivan Trofimovich (Super Welterweight\, 6 rounds)\n  * Nathan Quarless vs. Ryan Labourn (Cruiserweight\, 6 rounds)\n  * Joe Tyers vs. Jose Exequiel Sanchez (Featherweight\, 6 rounds)\n  * Kane Sullivan vs. Stefan Vincent (Super Lightweight\, 4 rounds)\n  * Cory Jones vs. Nabil Ahmed (Super Bantamweight\, 4 rounds)\nSource: FightNews.com
 DTEND:20261212T233000Z
 DTSTART:20261212T183000Z
 SUMMARY:Letjani Dube vs Jake Dodd
@@ -54,7 +54,7 @@ UID:20260410-houston-hitmen-vs-nyc-attitude-20260410@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Birmingham Conference and Events Centre\, Birmingham\, West Midlands\, United Kingdom\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Dylan Clift vs. Sam Kirk (6 rounds)\nUndercard:\n  * Josh Rose vs. TBA\n  * Joe Blundell vs. TBA\n  * Brandon Robinson vs. TBA\n  * Jay Van-Gelder vs. TBA\n  * Brad Coley vs. TBA\n  * Louis Merreywether vs. TBA\nSource: FightNews.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Birmingham Conference and Events Centre\, Birmingham\, West Midlands\, United Kingdom\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Dylan Clift vs. Sam Kirk (6 rounds)\nUndercard:\n  * Josh Rose vs. Ally B Lubanja\n  * Joe Blundell vs. TBA\n  * Brandon Robinson vs. TBA\n  * Jay Van-Gelder vs. Liam Fitzmaurice\n  * Brad Coley vs. Jemsi Kibazange\n  * Louis Merreywether vs. TBA\nSource: FightNews.com
 SUMMARY:Dylan Clift vs Sam Kirk
 UID:20261212-dylan-clift-sam-kirk@boxing-calendar
 END:VEVENT
@@ -150,7 +150,7 @@ UID:20260627-la-elite-vs-houston-hitmen-20260627@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Hilton Brighton Metropole\, Brighton\, East Sussex\, United Kingdom\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Harvey Dykes vs. Ross McGuigan\nUndercard:\n  * Michael McKinson vs. Cheikh Diop\n  * Liam Forrest vs. Robbie Chapman\n  * Jade Smith vs. Antonella Shirley Molina\n  * Sher Khan vs. Jacob Marrer\n  * Tom Simmons vs. Nazeer Khan\n  * Seifeddine Timoumi vs. Billy Gayles\n  * Harrison Barker vs. Jose Aguirre\nSource: FightNews.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Hilton Brighton Metropole\, Brighton\, East Sussex\, United Kingdom\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Harvey Dykes vs. Ross McGuigan (Heavyweight)\nUndercard:\n  * Michael McKinson vs. Cheikh Diop (Welterweight)\n  * Liam Forrest vs. Robbie Chapman (Super Middleweight)\n  * Jade Smith vs. Antonella Shirley Molina (Featherweight)\n  * Sher Khan vs. Jacob Marrer (Super Lightweight)\n  * Tom Simmons vs. Nazeer Khan (Cruiserweight)\n  * Seifeddine Timoumi vs. Billy Gayles (Super Middleweight)\n  * Harrison Barker vs. Jose Aguirre (Light Heavyweight)\n  * Oleksandr Zakhozhyi vs. Ben Vickers (Heavyweight)\nSource: FightNews.com
 SUMMARY:Brighton Rising: Harvey Dykes vs Ross McGuigan
 UID:20261212-harvey-dykes-ross-mcguigan@boxing-calendar
 END:VEVENT
@@ -237,13 +237,6 @@ DTEND:20260517T050000Z
 DTSTART:20260517T000000Z
 SUMMARY:NYC Attitude vs. Las Vegas Hustle [Stream: YouTube]
 UID:20260516-nyc-attitude-vs-las-vegas-hustle-20260516@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, December 10\, 2026\nLocation: Vale Arena\, Cardiff\, Wales\, United Kingdom\nTelevised on: DAZN\nStart: 01:00 PM CT\nMain Event: Jeamie Tshikeva vs. Justis Huni (12-round bout\, vacant Commonweath heavyweight championship at stake)\nUndercard:\n  * Sam Gilley vs. Brad Pauls (10-round bout\, super middleweights)\n  * Simon Ibekwe vs. Tom Schwarz (8-round bout\, heavyweights)\n  * Garan Croft vs. Harley Collison (8-round bout\, middleweights)\n  * Arlo Stephens vs. Lamah Griggs (4-round bout\, heavyweights)\n  * Juan Cuervo vs. Jose Maria Pombo (4-round bout\, welterweights)\n  * Ioan Croft vs. Dmitri Protkunas (8-round bout\, super middleweights)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20261211T000000Z
-DTSTART:20261210T190000Z
-SUMMARY:Jeamie Tshikeva vs. Justis Huni [TV: DAZN]
-UID:20261210-jeamie-tshikeva-justis-huni@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, June 20\, 2026\nLocation: Shriners\, 400 Ponce De Leon Ave NE\, Atlanta\, GA 30308\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -429,13 +422,6 @@ DTEND:20260523T050000Z
 DTSTART:20260523T000000Z
 SUMMARY:Houston Hitmen vs. San Antonio Snipers [Stream: YouTube]
 UID:20260522-houston-hitmen-vs-san-antonio-snipers-20260522@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, December 10\, 2026\nLocation: Orlando\, Fla.\nTelevised on: DAZN\nStart: 06:00 PM CT\nMain Event: Christopher Diaz vs. Alan Chaves (10-round bout\, lightweights)\nUndercard:\n  * Angel Barrientes vs. Alex Vallecillo (10-round bout\, junior featherweights)\n  * Robeisy Ramirez vs. TBA (10-round bout\, featherweights)\n  * Roberto Gomez vs. Jeremy Adorno (8-round bout\, junior lightweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20261211T050000Z
-DTSTART:20261211T000000Z
-SUMMARY:Christopher Diaz vs. Alan Chaves [TV: DAZN]
-UID:20261210-christopher-diaz-alan-chaves@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, July 10\, 2026\nLocation: Shriners\, 400 Ponce De Leon Ave NE\, Atlanta\, GA 30308\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -827,6 +813,12 @@ DTEND:20261130T080000Z
 DTSTART:20261130T030000Z
 SUMMARY:David Jimenez DEF. Seigo Yuri Akui
 UID:20261129-david-jimenez-vs-seigo-yuri-akui@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261213
+DESCRIPTION:Date: Sunday\, December 13\, 2026\nLocation: Holiday Inn Norwich-North\, Norwich\, Norfolk\, United Kingdom\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Lilyella Craw-Seaman vs. Jenifer Joklova (Welterweight\, 6 rounds)\nUndercard:\n  * Cullum Faherty vs. Garth Noot (Super Lightweight\, 6 rounds)\n  * Keano White vs. Connor Meanwell (Super Welterweight\, 6 rounds)\n  * Tommy Petchell vs. Jake Smith (Welterweight\, 4 rounds)\n  * Eryk Ciureja vs. Daniel Cahill (Featherweight\, 4 rounds)\nSource: FightNews.com
+SUMMARY:Christmas Box: Lilyella Craw-Seaman vs Jenifer Joklova
+UID:20261213-lilyella-craw-seaman-jenifer-joklova@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, June 21\, 2026\nLocation: Cowboys Dance Hall\, 3030 NE Interstate 410 Loop\, San Antonio\, TX 78218\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
