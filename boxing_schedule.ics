@@ -39,12 +39,6 @@ SUMMARY:Houston Hitmen vs. NYC Attitude [Stream: YouTube]
 UID:20260410-houston-hitmen-vs-nyc-attitude-20260410@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DESCRIPTION:Date: Saturday\, January 09\, 2027\nLocation: Bournemouth International Centre\, Bournemouth\, England\, United Kingdom\nTelevised on: DAZN (GB)\nStart: time TBC\nMain Event: Ryan Garner vs. Jazza Dickens (Super Featherweight\, 12 rounds\, WBC Interim World Super Featherweight)\nSource: FightNews.com
-SUMMARY:Ryan Garner vs Jazza Dickens - Coastal Chaos [TV: DAZN (GB)]
-UID:20270109-ryan-garner-jazza-dickens@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, December 20\, 2026\nLocation: Accra\, Ghana\nTelevised on: DAZN\nStart: time TBC\nMain Event: Jarrell Miller vs. Tony Yoka (12-round bout\, heavyweights)\nUndercard:\n  * Theo Allotey vs. Charlie Edwards (12-round bout\, junior bantamweights)\n  * Samuel Takyi vs. Reece Bellotti (10-round bout\, lightweights)\n  * Odel Kamara vs. Ally Mbukwa (4-round bout\, junior middleweights)\n  * Divine Omojor vs. Ignatius Onyango (4-round bout\, cruiserweights)\n  * Jonathan Tetteh vs. Elvis Ahorgah (10-round bout\, super middleweights)\n  * Jursly Vargas vs. Isaac Masembe (8-round bout\, lightweights)\n  * Jerry Lartey vs. Rimpassakde Kinda (10-round bout\, junior welterweights)\n  * Who wins the main event?\n  * Pick your winner ↗\nSource: BoxingNews24.com
 DTEND:20261221T080000Z
 DTSTART:20261221T030000Z
@@ -106,6 +100,13 @@ DTEND:20260628T050000Z
 DTSTART:20260628T000000Z
 SUMMARY:LA Elite vs. Houston Hitmen [Stream: YouTube]
 UID:20260627-la-elite-vs-houston-hitmen-20260627@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: Southorn Stadium\, Hong Kong\, Wan Chai\, Hong Kong\nTelevised on: not announced yet\nStart: 05:30 AM CT\nMain Event: Rex Tso vs. Lap Cheong Cheong (Bantamweight\, 10 rounds\, IBF Pan Pacific Bantamweight)\nUndercard:\n  * Claire Villarosa vs. Prasitsak Phaprom (Bantamweight\, 10 rounds)\nSource: FightNews.com
+DTEND:20261219T163000Z
+DTSTART:20261219T113000Z
+SUMMARY:The Clash of Undefeated: Rex Tso vs Lap Cheong Cheong
+UID:20261219-rex-tso-lap-cheong-cheong@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Dubai\, United Arab Emirates\nTelevised on: DAZN\, Prime Video PPV\nStart: time TBC\nMain Event: Jake Paul vs. Cedric Doumbe (8-round bout\, cruiserweights)\nUndercard:\n  * Chantelle Cameron vs. Mikaela Mayer (rematch\, 10-round bout\, WBO/WBA women’s junior middleweight championship held by Cameron)\n  * Alistair Overeem vs. Jim Manuwa (6-round bout\, heavyweights)\n  * Jahmal Harvey vs. Craig Morgan (8-round bout\, lightweights)\n  * Tamm Thibeault vs. Melinda Watpool (10-round bout\, WBO/IBF women’s middleweight championship held by Thibeault)\n  * Skye Nicolson vs. Narymane Benloucif Berche (10-round bout\, WBC women’s junior featherweight championship held by Nicolson)\n  * Mizuki Hiruta vs. Stephanie Silva (10-round bout\, WBO women’s junior bantamweight championship held by Hiruta)\n  * Avious Griffin vs. Jhan Carlos Ubarnes (10-round bout\, welterweights)\n  * Yokasta Valle vs. Brook Sibrian (10-round bout\, WBC women’s strawweight championship held by Valle)\n  * Nelvie Tiafack vs. Seun Salami (8-round bout\, heavyweights)\n  * Luan Medeiros vs. Keshan Jacoby Koaly (8-round bout\, lightweights)\n  * Pedro Conceicao vs. Noah Villaverde (6-round bout\, welterweights)\n  * Who wins the main event?\n  * Pick your winner ↗\nSource: BoxingNews24.com
@@ -220,6 +221,13 @@ SUMMARY:Vasiliy Lomachenko vs. Charly Suarez [TV: DAZN]
 UID:20270213-vasiliy-lomachenko-charly-suarez@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Sunday\, December 27\, 2026\nLocation: Government Complex Conference Centre\, Lusaka\, Lusaka Province\, Zambia\nTelevised on: not announced yet\nStart: 07:00 AM CT\nMain Event: Jacques Tshikubu Muvuud vs. Hassan Tiamiyu (Super Welterweight\, WBC Africa Super Welterweight)\nSource: FightNews.com
+DTEND:20261227T180000Z
+DTSTART:20261227T130000Z
+SUMMARY:Jacques Tshikubu Muvuud vs Hassan Tiamiyu
+UID:20261227-jacques-tshikubu-muvuud-hassan-tiamiyu@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, April 17\, 2026\nLocation: Nashville Municipal Auditorium\, 417 4th Ave N\, Nashville\, TN 37201\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260418T050000Z
 DTSTART:20260418T000000Z
@@ -232,6 +240,13 @@ DTEND:20260503T050000Z
 DTSTART:20260503T000000Z
 SUMMARY:NYC Attitude vs. Philadelphia Smoke [Stream: YouTube]
 UID:20260502-nyc-attitude-vs-philadelphia-smoke-20260502@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: Hall O\, Differdange\, Esch-sur-Alzette\, Luxembourg\nTelevised on: not announced yet\nStart: 11:00 AM CT\nMain Event: Adam Messibah vs. Julien Dimna (Middleweight\, 10 rounds)\nUndercard:\n  * Michael Moreira vs. Antonio Borovina (Cruiserweight\, 8 rounds)\n  * Ibrahim Traore vs. Josip Pehar (Cruiserweight\, 8 rounds)\n  * Saad Anki vs. Merab Turkadze (Middleweight\, 6 rounds)\n  * Americo D'Urbani Ducret vs. Ante Kuzman (Cruiserweight\, 4 rounds)\n  * Armen Yepremyan vs. Sofiane Khati (Middleweight\, IBF Mediterranean Middleweight)\nSource: FightNews.com
+DTEND:20261219T220000Z
+DTSTART:20261219T170000Z
+SUMMARY:Armen Yepremyan vs Sofiane Khati
+UID:20261219-adam-messibah-julien-dimna@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, March 27\, 2026\nLocation: Center Stage Theater\, 1374 W Peachtree St NW\, Atlanta\, GA 30309\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -275,12 +290,6 @@ SUMMARY:Anthony Cacace vs. Nick Ball [TV: DAZN]
 UID:20261219-anthony-cacace-nick-ball@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261230
-DESCRIPTION:Date: Wednesday\, December 30\, 2026\nLocation: Tokyo\, Tokyo\, Japan\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Yuga Ozaki vs. Arvin Magramo (Light Flyweight\, 10 rounds\, WBC Light Flyweight Title Eliminator)\nSource: FightNews.com
-SUMMARY:Yuga Ozaki vs Arvin Magramo
-UID:20261230-yuga-ozaki-arvin-magramo@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270109
 DESCRIPTION:Date: Saturday\, January 09\, 2027\nLocation: Coliseo de Puerto Rico José Miguel Agrelot\, San Juan\, Puerto Rico\, Puerto Rico\nTelevised on: DAZN\, TNT\, truTV\nStart: time TBC\nMain Event: Amanda Serrano vs. Skye Falzon (12-round bout\, WBO/WBA women’s featherweight championship held by Serrano)\nUndercard:\n  * Oscar Collazo vs. Joey Canoy (12-round bout\, lineal/WBA strawweight championship held by Collazo)\n  * Jan Paul Rivera vs. TBA (10-round bout\, featherweight)\n  * Shurretta Metcalf vs. Krystal Rosado (rematch\, 8-round bout\, female bantamweights)\n  * Juanmita Lopez vs. TBA (8-round bout\, junior bantamweights)\n  * Who wins the main event?\n  * Pick your winner ↗\nSource: BoxingNews24.com
 SUMMARY:Amanda Serrano vs. Skye Falzon [TV: DAZN\, TNT +1]
@@ -294,8 +303,9 @@ SUMMARY:Hebert Conceicao Sousa DEF. Isaias Lucero
 UID:20261212-hebert-conceicao-sousa-vs-isaias-lucero@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Ghud Park\, Accra\, Greater Accra\, Ghana\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Moses Adjei Selvi vs. Yusuf Muhammed Olalekan (Super Bantamweight\, WBA Africa Gold Super Bantamweight)\nUndercard:\n  * Holy Dorgbetor vs. Success Tetteh\n  * Africanus Neequaye vs. Idris Badmus (Super Lightweight\, 8 rounds\, WBA Africa Gold Super Lightweight)\n  * Majid Yakubu vs. Riliwan Lawal (Lightweight)\n  * Sarah Apew vs. Najma Isike\nSource: FightNews.com
+DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Ghud Park\, Accra\, Greater Accra\, Ghana\nTelevised on: not announced yet\nStart: 10:00 AM CT\nMain Event: Moses Adjei Selvi vs. Yusuf Muhammed Olalekan (Super Bantamweight\, WBA Africa Gold Super Bantamweight)\nUndercard:\n  * Holy Dorgbetor vs. Success Tetteh\n  * Africanus Neequaye vs. Idris Badmus (Super Lightweight\, 8 rounds\, WBA Africa Gold Super Lightweight)\n  * Majid Yakubu vs. Riliwan Lawal (Lightweight)\n  * Sarah Apew vs. Najma Isike\nSource: FightNews.com
+DTEND:20261224T210000Z
+DTSTART:20261224T160000Z
 SUMMARY:Africa Gift Box: Moses Adjei Selvi vs Yusuf Muhammed Olalekan
 UID:20261224-moses-adjei-selvi-yusuf-muhammed-olalekan@boxing-calendar
 END:VEVENT
@@ -425,18 +435,24 @@ SUMMARY:Adam Azim DEF. Gabriel Valenzuela
 UID:20261204-adam-azim-vs-gabriel-valenzuela@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Wednesday\, December 16\, 2026\nLocation: 4Ways Farmers Market\, Johannesburg\, Gauteng\, South Africa\nTelevised on: not announced yet\nStart: 09:00 AM CT\nMain Event: Saarah Karriem vs. Samkelo Mbambo (Women'S Super Featherweight\, 8 rounds\, Vacant WBC Youth Women's Super Featherweight)\nUndercard:\n  * Mayamiko Mozland vs. Merven Nguno (8 rounds)\nSource: FightNews.com
-DTEND:20261216T200000Z
-DTSTART:20261216T150000Z
-SUMMARY:One Nation: Saarah Karriem vs Samkelo Mbambo
-UID:20261216-saarah-karriem-samkelo-mbambo@boxing-calendar
+DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: Sala Urbana\, Naucalpan\, State of Mexico\, Mexico\nTelevised on: not announced yet\nStart: 05:00 PM CT\nMain Event: Soledad Vargas vs. Marylin Badillo (Women'S Super Flyweight\, WBC Silver Women's Super Flyweight)\nUndercard:\n  * Christopher Manjarrez vs. Oliver Ascanio (8 rounds)\n  * Jaime Sanchez vs. Jose Mendoza (Super Flyweight\, Youth Super Flyweight)\n  * Job Andrade vs. TBA (6 rounds)\n  * Erick Campos vs. Carlos Reyes (8 rounds)\n  * Derek Juarez vs. Jafeth Lozano (4 rounds)\n  * Donovan Hernandez vs. Diego Diaz (4 rounds)\n  * Isaac Esponda vs. Jesus Escalona (4 rounds)\n  * Ever Martinez vs. Aldo Agustin (4 rounds)\n  * Alex Gueche vs. TBA (8 rounds)\n  * Aldo Zequeida vs. Jose Ortega (6 rounds)\n  * Irving Contreras vs. Nicolas Navarrete (4 rounds)\n  * Pamela Garcia vs. Camila Martinez (4 rounds)\nSource: FightNews.com
+DTEND:20261220T040000Z
+DTSTART:20261219T230000Z
+SUMMARY:Soledad Vargas vs Marylin Badillo
+UID:20261219-soledad-vargas-marylin-badillo@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, December 31\, 2026\nLocation: Tokyo\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Kazuto Ioka vs. Reymart Gaballo (12-round bout\, bantamweights)\nUndercard:\n  * Daiya Kira vs. Jean Carlos Vargas (12-round bout\, vacant WBA “regular” flyweight championship at stake)\n  * Daigo Higa vs. Yonnaiquer Rondon (8-round bout\, junor featherweights)\n  * Yuga Ozaki vs. Arvin Magramo (10-round bout\, WBC junior flyweight eliminator)\n  * Kantaro Juri vs. Ryusei Baba (8-round bout\, junior bantamweights)\n  * Yukinori Oguni vs. Alex Santisima Jr. (8-round bout\, junior featherweights)\n  * Kenshin Yura vs. Romer Pinili (8-round bout\, junior welterweights)\n  * Akane Fujiwara vs. Peeyalux Sanpokang (8-round bout\, female junior featherweights)\nSource: BoxingNews24.com
-DTEND:20270101T080000Z
-DTSTART:20270101T030000Z
+DTSTART;VALUE=DATE:20261231
+DESCRIPTION:Date: Thursday\, December 31\, 2026\nLocation: EBARA WAVE Arena Ota\, Tokyo\, Tokyo\, Japan\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Kazuto Ioka vs. Reymart Gaballo (12-round bout\, bantamweights)\nUndercard:\n  * Daiya Kira vs. Jean Carlos Vargas (12-round bout\, vacant WBA “regular” flyweight championship at stake)\n  * Daigo Higa vs. Yonnaiquer Rondon (8-round bout\, junor featherweights)\n  * Yuga Ozaki vs. Arvin Magramo (10-round bout\, WBC junior flyweight eliminator)\n  * Kantaro Juri vs. Ryusei Baba (8-round bout\, junior bantamweights)\n  * Yukinori Oguni vs. Alex Santisima Jr. (8-round bout\, junior featherweights)\n  * Kenshin Yura vs. Romer Pinili (8-round bout\, junior welterweights)\n  * Akane Fujiwara vs. Peeyalux Sanpokang (8-round bout\, female junior featherweights)\nSource: BoxingNews24.com
 SUMMARY:Kazuto Ioka vs. Reymart Gaballo
 UID:20261231-kazuto-ioka-reymart-gaballo@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Friday\, December 18\, 2026\nLocation: Laboma Beach Resort\, Accra\, Greater Accra\, Ghana\nTelevised on: not announced yet\nStart: 12:00 PM CT\nMain Event: Seth Gyimah vs. Stephen Ackon (Cruiserweight\, 10 rounds\, UBO Inter-Continental Cruiserweight (vacant))\nUndercard:\n  * Benjamin Lamptey vs. Isaac Odartey Lamptey (Featherweight\, 10 rounds\, Ghana Boxing Authority Featherweight)\n  * Michael Abban vs. Joseph Akai Nettey (Super Flyweight\, 10 rounds\, WBA Africa Super Flyweight)\n  * Jacob Tetteh Laryea vs. Isaac Commey (Super Welterweight\, 10 rounds)\n  * Daniel Gorsh vs. Gabriel Odoi Laryea (Super Bantamweight\, 10 rounds)\n  * Joseph Commey vs. Anama Dotse (Lightweight\, 8 rounds)\n  * Sampson Segbedzi vs. Gideon Agbosu (Super Welterweight\, 8 rounds)\n  * Emmanuel Martey vs. Michael Osmanu Osunla (Light Heavyweight\, 8 rounds)\n  * James Odartey Lamptey vs. Anapimoore Junior (Super Welterweight\, 8 rounds)\n  * Derrick Mensah vs. Isaac Quaye (Super Flyweight\, 8 rounds)\n  * Ekow Wilson vs. Isaac Taylor (Super Featherweight\, 8 rounds)\n  * Kelvin Okoe Abbey vs. Emmanuel Allotey (Welterweight\, 6 rounds)\n  * Isaac Aryee vs. Emmanuel Noi Mensah (Welterweight\, 6 rounds)\n  * Levi Mensah Ankrah vs. Sampson Quaye (Lightweight\, 6 rounds)\nSource: FightNews.com
+DTEND:20261218T230000Z
+DTSTART:20261218T180000Z
+SUMMARY:Michael Abban vs Joseph Akai Nettey
+UID:20261218-seth-gyimah-stephen-ackon@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: Coliseo Ruben Rodriguez\nStart: 07:00 PM CT\nResults:\n  Stephanie Pineiro DEF. Litzy Vazquez - Unanimous Decision\n  Joshua Pagan DEF. Orlando Gonzalez - Knockout\nSource: BoxingScene.com
@@ -481,6 +497,12 @@ SUMMARY:John Cantrell vs. Dimar Ortuz
 UID:20270109-john-cantrell-dimar-ortuz@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DESCRIPTION:Date: Friday\, January 08\, 2027\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: time TBC\nMain Event: José Luis Navarro Jr. vs. Kamil Kuzdzien (Super Middleweight\, EBU European Super Middleweight)\nUndercard:\n  * Cintia Sánchez vs. Jazmín Gala Villarino (Women'S Minimumweight\, WBA Gold Women's Minimumweight)\nSource: FightNews.com
+SUMMARY:José Luis Navarro Jr. vs Kamil Kuzdzien
+UID:20270108-jos-luis-navarro-jr-kamil-kuzdzien@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, March 29\, 2026\nLocation: Roadrunner Boston\, 89 Guest St\, Boston\, MA 02135\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260330T050000Z
 DTSTART:20260330T000000Z
@@ -502,17 +524,11 @@ SUMMARY:Rohan Polanco vs. Jorge Lugo Cota
 UID:20261219-rohan-polanco-jorge-lugo-cota@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 18\, 2026\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Jose Luis Navarro vs. Kamil Kuzdzien (12-round bout\, European super middleweight championship held by Navarro)\nSource: BoxingNews24.com
+DESCRIPTION:Date: Friday\, December 18\, 2026\nLocation: Madrid\, Spain\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Jose Luis Navarro vs. Kamil Kuzdzien (12-round bout\, European super middleweight championship held by Navarro)\nSource: BoxingNews24.com
 DTEND:20261219T080000Z
 DTSTART:20261219T030000Z
 SUMMARY:Jose Luis Navarro vs. Kamil Kuzdzien
 UID:20261218-jose-luis-navarro-kamil-kuzdzien@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DESCRIPTION:Date: Friday\, December 18\, 2026\nLocation: Laboma Beach Resort\, Accra\, Greater Accra\, Ghana\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Michael Abban vs. Joseph Akai Nettey (Super Flyweight\, 10 rounds\, WBA Africa Super Flyweight)\nSource: FightNews.com
-SUMMARY:Michael Abban vs Joseph Akai Nettey
-UID:20261218-michael-abban-joseph-akai-nettey@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Salle Des Etoiles Monte-Carlo Sporting\nStart: 12:00 PM CT\nResults:\n  George Liddard DEF. Michel Soro - TKO In Round 12\n  Moussa Gholam DEF. Josh Padley - TKO In Round 5\n  Junaid Bostan DEF. Ishmael Davis - Split Decision\n  Brandon Mosqueda DEF. Xu Can - TKO In Round 8\n  Leo Atang DEF. Mateus Munhoz da Penha - TKO In Round 2\nSource: BoxingScene.com
@@ -627,13 +643,6 @@ SUMMARY:Nashville Smash vs. Atlanta Attack [Stream: YouTube]
 UID:20260612-nashville-smash-vs-atlanta-attack-20260612@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, December 17\, 2026\nLocation: Jashtyk Arena\, Bishkek\, Kyrgyzstan\nTelevised on: not announced yet\nStart: 04:00 AM CT\nMain Event: Nurbek Valizhonov vs. Chandru G (Cruiserweight\, IBF Asia Oceania Cruiserweight)\nSource: FightNews.com
-DTEND:20261217T150000Z
-DTSTART:20261217T100000Z
-SUMMARY:MUUN Boxing Promotion: Nurbek Valizhonov vs Chandru G
-UID:20261217-nurbek-valizhonov-chandru-g@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: The Halls\nStart: 09:00 PM CT\nResults:\n  Conah Walker DEF. Alexis Rocha - KO In Round 2\n  Tiah-Mai Ayton DEF. Tori-Ellis Willetts - TKO In Round 10\n  Louie Ward DEF. James Francis - TKO In Round 4\n  Harley Burrows DEF. Giulio Fiorillo - TKO In Round 2\n  William Crolla DEF. Billy Stanbury - TKO In Round 2\n  Galal Yafai DEF. Eduardo Ajito - TKO In Round 5\nSource: BoxingScene.com
 DTEND:20261206T080000Z
 DTSTART:20261206T030000Z
@@ -744,13 +753,6 @@ DTEND:20270131T000000Z
 DTSTART:20270130T190000Z
 SUMMARY:Daniel Dubois vs. Joseph Parker [TV: DAZN (PPV)]
 UID:20270130-daniel-dubois-joseph-parker@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Osceola Heritage Park in Kissimmee\, Florida\nTelevised on: YouTube\nStart: 05:00 PM CT\nSource: ProBoxTV.com
-DTEND:20261213T040000Z
-DTSTART:20261212T230000Z
-SUMMARY:ProBox TV Championship SeriesLuis “Venado” Lopez vs. Angel Daniel Garcia [Stream: YouTube]
-UID:20261212-probox-tv-championship-seriesluis-venado-lopez-vs-angel-daniel-garcia-20261212@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, May 03\, 2026\nLocation: Hilton Houston North - Raphael Ballroom\, 12400 Greenspoint Dr\, Houston\, TX 77060\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
