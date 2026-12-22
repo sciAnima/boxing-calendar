@@ -11,6 +11,13 @@ SUMMARY:William Zepeda vs. Jadier Herrera [TV: DAZN]
 UID:20270313-william-zepeda-jadier-herrera@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Friday\, January 29\, 2027\nLocation: The Chelsea\nTelevised on: Sky Sports\, Paramount+\nStart: 08:00 PM CT\nSource: BoxingScene.com
+DTEND:20270130T070000Z
+DTSTART:20270130T020000Z
+SUMMARY:Edgar Berlanga vs. Connor Coyle [TV: Sky Sports\, Paramount+]
+UID:20270129-edgar-berlanga-vs-connor-coyle@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, May 29\, 2026\nLocation: Utah Tech University - Burns Arena\, 225 S Univ Ave\, St. George\, UT 84770\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260530T050000Z
 DTSTART:20260530T000000Z
@@ -23,13 +30,6 @@ DTEND:20260411T050000Z
 DTSTART:20260411T000000Z
 SUMMARY:Houston Hitmen vs. NYC Attitude [Stream: YouTube]
 UID:20260410-houston-hitmen-vs-nyc-attitude-20260410@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Sunday\, December 20\, 2026\nLocation: State House Forecourt\, Accra\, Ghana\nTelevised on: DAZN\nStart: 12:00 PM CT\nMain Event: Jarrell Miller vs. Tony Yoka (12-round bout\, heavyweights)\nUndercard:\n  * Theo Allotey vs. Charlie Edwards\n  * WBO Global super flyweight title\n  * Samuel Takyi vs. Reece Bellotti (10-round bout\, WBA Africa lightweight title)\n  * Odel Kamara vs. Ally Mbukwa (4-round bout\, junior middleweights)\n  * Divine Omojor vs. Ignatius Onyango (4-round bout\, cruiserweights)\n  * Jonathan Tetteh vs. Elvis Ahorgah\n  * WBA Africa title\n  * Jursly Vargas vs. Isaac Masembe (8-round bout\, lightweights)\n  * Jerry Lartey vs. Rimpassakde Kinda (10-round bout\, junior welterweights)\n  * Main event fan picks\n  * View fan picks ↗\nSource: BoxingNews24.com
-DTEND:20261220T230000Z
-DTSTART:20261220T180000Z
-SUMMARY:Jarrell Miller vs. Tony Yoka [TV: DAZN]
-UID:20261220-jarrell-miller-tony-yoka@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, April 18\, 2026\nLocation: Curtis Culwell Center\, 4999 Naaman Forest Blvd\, Garland\, TX 75040\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
@@ -95,7 +95,7 @@ SUMMARY:LA Elite vs. Houston Hitmen [Stream: YouTube]
 UID:20260627-la-elite-vs-houston-hitmen-20260627@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: Chase Center\, California\nStart: 07:00 PM CT\nResults:\n  Devin Haney DEF. Liam Paro - Unanimous Decision\n  Brian Norman Jr. DEF. Abel Ramos - Unanimous Decision\n  Jesus Ramos DEF. Francis Hogan - TKO In Round 12\n  Delante Johnson DEF. Julio Luna - KO In Round 2\n  Benjamin Johnson DEF. Juan Aranda - KO In Round 4\n  Julius Ballo DEF. Luis Hernandez - Unanimous Decision\n  Jordan Roach DEF. Guillermo Gutierrez - Unanimous Decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: Chase Center\, California\nStart: 07:00 PM CT\nResults:\n  Devin Haney DEF. Liam Paro - Unanimous decision\n  Brian Norman Jr. DEF. Abel Ramos - Unanimous decision\n  Jesus Ramos DEF. Francis Hogan - TKO in round 12\n  Delante Johnson DEF. Julio Luna - KO in round 2\n  Benjamin Johnson DEF. Juan Aranda - KO in round 4\n  Julius Ballo DEF. Luis Hernandez - Unanimous decision\n  Jordan Roach DEF. Guillermo Gutierrez - Unanimous decision\nSource: BoxingScene.com
 DTEND:20261220T060000Z
 DTSTART:20261220T010000Z
 SUMMARY:Devin Haney DEF. Liam Paro
@@ -137,7 +137,7 @@ SUMMARY:Boston Butchers vs. Philadelphia Smoke [Stream: YouTube]
 UID:20260613-boston-butchers-vs-philadelphia-smoke-20260613@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Cbus Super Stadium\nStart: 08:00 PM CT\nResults:\n  Erislandy Lara DEF. Tim Tszyu - KO In Round 10\n  Liam Wilson DEF. Elnur Samedov - TKO In Round 2\n  Jermell Charlo DEF. Brock Jarvis - KO In Round 5\n  Kirra Ruston DEF. Sanderson Diaz - TKO In Round 3\n  Callum Peters DEF. Winston Hill - KO In Round 1\n  Demsey McKean DEF. Lasher Kurun - TKO In Round 1\n  Hassan Hamdan DEF. Riley Allan - TKO In Round 4\n  Koen Mazoudier DEF. Jed Morris - Unanimous Decision\n  Jack Newman DEF. Thanakorn Pumlumnow - KO In Round 1\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Cbus Super Stadium\nStart: 08:00 PM CT\nResults:\n  Erislandy Lara DEF. Tim Tszyu - KO in round 10\n  Liam Wilson DEF. Elnur Samedov - TKO in round 2\n  Jermell Charlo DEF. Brock Jarvis - KO in round 5\n  Kirra Ruston DEF. Sanderson Diaz - TKO in round 3\n  Callum Peters DEF. Winston Hill - KO in round 1\n  Demsey McKean DEF. Lasher Kurun - TKO in round 1\n  Hassan Hamdan DEF. Riley Allan - TKO in round 4\n  Koen Mazoudier DEF. Jed Morris - Unanimous decision\n  Jack Newman DEF. Thanakorn Pumlumnow - KO in round 1\nSource: BoxingScene.com
 DTEND:20261213T070000Z
 DTSTART:20261213T020000Z
 SUMMARY:Erislandy Lara DEF. Tim Tszyu
@@ -179,7 +179,7 @@ SUMMARY:Phoenix Fury vs. Atlanta Attack [Stream: YouTube]
 UID:20260620-phoenix-fury-vs-atlanta-attack-20260620@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: Principality Stadium\nStart: 12:00 PM CT\nResults:\n  Anthony Joshua DEF. Tyson Fury - Majority Decision\n  Hayato Tsutsumi DEF. Victor Pasillas - Split Decision\n  Joe Cordina DEF. Mauricio Lara - Unanimous Decision\n  Martin Bakole DEF. Deontay Wilder - TKO In Round 3\n  Moses Jolly DEF. Igor Adiel Macedo - Unanimous Decision\n  Costantino "Costas" Nanga DEF. Lerrone Richards - Won on points\, 77-75.\n  Michael Essomba DEF. Da’Mazion Vanhouter - Won on points\, 77-74.\n  Reito Tsutsumi DEF. Muheeb Fazeldin - TKO In Round 1\n  Mikie Tallon DEF. Sean Bruce - Won on points\, 58-56.\n  Mohammed Alakel DEF. Rogger Rivera - Won on points\, 60-54.\n  Odel Kamara DEF. Patrik Matejcek - Won on points\, 40-35.\n  Roman Fury DEF. Adam Kolarik - Won on points\, 40-36.\nSource: BoxingScene.com
+DESCRIPTION:Date: Friday\, December 11\, 2026\nLocation: Principality Stadium\nStart: 12:00 PM CT\nResults:\n  Anthony Joshua DEF. Tyson Fury - Majority decision\n  Hayato Tsutsumi DEF. Victor Pasillas - Split decision\n  Joe Cordina DEF. Mauricio Lara - Unanimous decision\n  Martin Bakole DEF. Deontay Wilder - TKO in round 3\n  Moses Jolly DEF. Igor Adiel Macedo - Unanimous decision\n  Costantino "Costas" Nanga DEF. Lerrone Richards - Won on points\, 77-75.\n  Michael Essomba DEF. Da’Mazion Vanhouter - Won on points\, 77-74.\n  Reito Tsutsumi DEF. Muheeb Fazeldin - TKO in round 1\n  Mikie Tallon DEF. Sean Bruce - Won on points\, 58-56.\n  Mohammed Alakel DEF. Rogger Rivera - Won on points\, 60-54.\n  Odel Kamara DEF. Patrik Matejcek - Won on points\, 40-35.\n  Roman Fury DEF. Adam Kolarik - Won on points\, 40-36.\nSource: BoxingScene.com
 DTEND:20261211T230000Z
 DTSTART:20261211T180000Z
 SUMMARY:Anthony Joshua DEF. Tyson Fury
@@ -207,7 +207,7 @@ SUMMARY:Ryan Garcia vs. Teofimo Lopez [TV: DAZN (PPV)]
 UID:20270206-ryan-garcia-teofimo-lopez@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: The Venue Riyadh Season\nNetwork: Paramount+\nStart: 09:00 PM CT\nResults:\n  Aaron McKenna DEF. Jevgenijs Aleksejevs - Unanimous Decision\n  Vladyslav Sirenko DEF. Charles Martin - Unanimous Decision\n  Andrew Tabiti DEF. Jack Massey - Unanimous Decision\n  Zak Chelli DEF. Jesse Hart - Split Decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: The Venue Riyadh Season\nNetwork: Paramount+\nStart: 09:00 PM CT\nResults:\n  Aaron McKenna DEF. Jevgenijs Aleksejevs - Unanimous decision\n  Vladyslav Sirenko DEF. Charles Martin - Unanimous decision\n  Andrew Tabiti DEF. Jack Massey - Unanimous decision\n  Zak Chelli DEF. Jesse Hart - Split decision\nSource: BoxingScene.com
 DTEND:20261205T080000Z
 DTSTART:20261205T030000Z
 SUMMARY:Zuffa Boxing 14: Aaron McKenna DEF. Jevgenijs Aleksejevs
@@ -256,7 +256,7 @@ SUMMARY:Atlanta Attack vs. Nashville Smash [Stream: YouTube]
 UID:20260327-atlanta-attack-vs-nashville-smash-20260327@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: Desert Diamond Arena\, Arizona\nStart: 07:00 PM CT\nResults:\n  David Benavidez DEF. Michal Cieslak - TKO In Round 3\n  Vergil Ortiz Jr. DEF. Brian Mendoza - Majority Decision\n  Emiliano Vargas DEF. Omar Juarez - Split Decision\n  Nikita Tszyu DEF. Roberto Valenzuela Jr. - Unanimous Decision\n  Marco Romero DEF. Cruse Stewart - KO In Round 1\n  Elijah Garcia DEF. Thomas O'Toole - TKO In Round 5\n  Luis Reynaldo Nunez DEF. Toshiki Shimomachi - Unanimous Decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: Desert Diamond Arena\, Arizona\nStart: 07:00 PM CT\nResults:\n  David Benavidez DEF. Michal Cieslak - TKO in round 3\n  Vergil Ortiz Jr. DEF. Brian Mendoza - Majority decision\n  Emiliano Vargas DEF. Omar Juarez - Split decision\n  Nikita Tszyu DEF. Roberto Valenzuela Jr. - Unanimous decision\n  Marco Romero DEF. Cruse Stewart - KO in round 1\n  Elijah Garcia DEF. Thomas O'Toole - TKO in round 5\n  Luis Reynaldo Nunez DEF. Toshiki Shimomachi - Unanimous decision\nSource: BoxingScene.com
 DTEND:20261206T060000Z
 DTSTART:20261206T010000Z
 SUMMARY:David Benavidez DEF. Michal Cieslak
@@ -270,14 +270,21 @@ SUMMARY:Miami Assassins vs. NYC Attitude [Stream: YouTube]
 UID:20260614-miami-assassins-vs-nyc-attitude-20260614@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, January 09\, 2027\nLocation: Coliseo de Puerto Rico\, San Juan\, Puerto Rico\nTelevised on: DAZN\, TNT\, truTV\nStart: 06:00 PM CT\nMain Event: Amanda Serrano vs. Skye Falzon (12-round bout\, WBO/WBA women’s featherweight championship held by Serrano)\nUndercard:\n  * Oscar Collazo vs. Joey Canoy (12-round bout\, lineal/WBA strawweight championship held by Collazo)\n  * Jan Paul Rivera vs. TBA (10-round bout\, featherweight)\n  * Shurretta Metcalf vs. Krystal Rosado (rematch\, 8-round bout\, female bantamweights)\n  * Juanmita Lopez vs. Mario Hernandez (8-round bout\, junior bantamweights)\n  * Adelaida Ruiz vs. LeAnna Cruz\n  * WBC super flyweight title\n  * Elise Soto vs. Mia Ellis\n  * vacant WBO super featherweight title\n  * Alexis Chaparro vs. Daine Smikle (8-round bout\, middleweights)\n  * Jerryanis Morales vs. Yadira Mendoza\n  * junior flyweights\n  * Who wins the main event?\n  * Pick your winner ↗\nSource: BoxingNews24.com
+DESCRIPTION:Date: Saturday\, January 09\, 2027\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: 11:30 AM CT\nMain Event: José Luis Navarro Jr. vs. Kamil Kuzdzien (Super Middleweight\, EBU European Super Middleweight)\nUndercard:\n  * Cintia Sánchez vs. Jazmín Gala Villarino (Women'S Minimumweight\, WBA Gold Women's Minimumweight)\nSource: FightNews.com
+DTEND:20270109T223000Z
+DTSTART:20270109T173000Z
+SUMMARY:José Luis Navarro Jr. vs Kamil Kuzdzien
+UID:20270109-jos-luis-navarro-jr-kamil-kuzdzien@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Saturday\, January 09\, 2027\nLocation: Coliseo de Puerto Rico\, San Juan\, Puerto Rico\nTelevised on: DAZN\, TNT\, truTV\nStart: 06:00 PM CT\nMain Event: Amanda Serrano vs. Skye Falzon (12-round bout\, WBO/WBA women’s featherweight championship held by Serrano)\nUndercard:\n  * Oscar Collazo vs. Joey Canoy (12-round bout\, lineal/WBA strawweight championship held by Collazo)\n  * Jan Paul Rivera vs. TBA (10-round bout\, featherweight)\n  * Shurretta Metcalf vs. Krystal Rosado (rematch\, 8-round bout\, female bantamweights)\n  * Juanmita Lopez vs. Mario Hernandez (8-round bout\, super flyweights (115 lbs\, 52.2 kg))\n  * Adelaida Ruiz vs. LeAnna Cruz\n  * WBC super flyweight title\n  * Elise Soto vs. Mia Ellis\n  * vacant WBO super featherweight title\n  * Alexis Chaparro vs. Daine Smikle (8-round bout\, middleweights)\n  * Jerryanis Morales vs. Yadira Mendoza (4-round bout\, light flyweights)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270110T050000Z
 DTSTART:20270110T000000Z
 SUMMARY:Amanda Serrano vs. Skye Falzon [TV: DAZN\, TNT +1]
 UID:20270109-amanda-serrano-skye-falzon@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Osceola Heritage Park\, Florida\nStart: 06:00 PM CT\nResults:\n  Hebert Conceicao Sousa DEF. Isaias Lucero - TKO In Round 8\n  Angel Garcia DEF. Frency Fortunato Saya - KO In Round 2\n  Malachi Ross DEF. Rashid Stevens - TKO In Round 2\n  Hugo Amador Mendez DEF. Moises Abraham Garcia Zenteno - TKO In Round 2\n  Ramon Ordonez DEF. Francisco Guadalupe Rubio Tejada - Unanimous Decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Osceola Heritage Park\, Florida\nStart: 06:00 PM CT\nResults:\n  Hebert Conceicao Sousa DEF. Isaias Lucero - TKO in round 8\n  Angel Garcia DEF. Frency Fortunato Saya - KO in round 2\n  Malachi Ross DEF. Rashid Stevens - TKO in round 2\n  Hugo Amador Mendez DEF. Moises Abraham Garcia Zenteno - TKO in round 2\n  Ramon Ordonez DEF. Francisco Guadalupe Rubio Tejada - Unanimous decision\nSource: BoxingScene.com
 DTEND:20261213T050000Z
 DTSTART:20261213T000000Z
 SUMMARY:Hebert Conceicao Sousa DEF. Isaias Lucero
@@ -298,14 +305,14 @@ SUMMARY:Naoya Inoue vs. Bruce Carrington [TV: Netflix]
 UID:20270309-naoya-inoue-bruce-carrington@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, December 10\, 2026\nLocation: Vale Sports Arena\nStart: 09:00 PM CT\nResults:\n  Justis Huni DEF. Jeamie 'TKV' Tshikeva - TKO In Round 10\nSource: BoxingScene.com
+DESCRIPTION:Date: Thursday\, December 10\, 2026\nLocation: Vale Sports Arena\nStart: 09:00 PM CT\nResults:\n  Justis Huni DEF. Jeamie 'TKV' Tshikeva - TKO in round 10\nSource: BoxingScene.com
 DTEND:20261211T080000Z
 DTSTART:20261211T030000Z
 SUMMARY:Justis Huni DEF. Jeamie 'TKV' Tshikeva
 UID:20261210-justis-huni-vs-jeamie-tshikeva@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: The O2 Belfast\nStart: 01:00 PM CT\nResults:\n  Anthony Cacace DEF. Nick Ball - Unanimous Decision\n  Lewis Crocker DEF. Owen Cooper - TKO In Round 3\n  Adam Olaniyan DEF. Olexandr Streltsov - TKO In Round 1\n  Henry Turner DEF. Tyrone McKenna - Unanimous Decision\n  Steven Cairns DEF. Josh Blenkiron - Unanimous Decision\n  Reese Lynch DEF. Paddy Walsh - KO In Round 3\n  Eoghan Lavin DEF. Graham McCormack\n  Rashid Omar DEF. Teo Alin - KO In Round 1\n  Machlan Arthur DEF. Liam Macmillan - KO In Round 1\n  Kyle Smith DEF. Connor Goulding\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 19\, 2026\nLocation: The O2 Belfast\nStart: 01:00 PM CT\nResults:\n  Anthony Cacace DEF. Nick Ball - Unanimous decision\n  Lewis Crocker DEF. Owen Cooper - TKO in round 3\n  Adam Olaniyan DEF. Olexandr Streltsov - TKO in round 1\n  Henry Turner DEF. Tyrone McKenna - Unanimous decision\n  Steven Cairns DEF. Josh Blenkiron - Unanimous decision\n  Reese Lynch DEF. Paddy Walsh - KO in round 3\n  Eoghan Lavin DEF. Graham McCormack\n  Rashid Omar DEF. Teo Alin - KO in round 1\n  Machlan Arthur DEF. Liam Macmillan - KO in round 1\n  Kyle Smith DEF. Connor Goulding\nSource: BoxingScene.com
 DTEND:20261220T000000Z
 DTSTART:20261219T190000Z
 SUMMARY:Anthony Cacace DEF. Nick Ball
@@ -375,13 +382,6 @@ SUMMARY:Houston Hitmen vs. San Antonio Snipers [Stream: YouTube]
 UID:20260322-houston-hitmen-vs-san-antonio-snipers-20260322@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 18\, 2026\nTelevised on: DAZN\nStart: 09:00 PM CT\nSource: DAZN.com
-DTEND:20261219T080000Z
-DTSTART:20261219T030000Z
-SUMMARY:DeMoor vs. Arlovski [TV: DAZN]
-UID:20261218-demoor-vs-arlovski@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Monday\, January 11\, 2027\nLocation: Toyota Arena Tokyo\, Japan\nTelevised on: Amazon Japan (プライム・ビデオ)\nStart: 01:00 AM CT\nMain Event: Tenshin Nasukawa vs. Antonio Vargas (10-round bout\, bantamweights)\nUndercard:\n  * Shokichi Iwata vs. Rene Santiago (12-round bout\, WBC/WBO/WBA junior flyweight unification)\n  * Cristobal Lorente vs. Mikito Nakano (10-round bout\, WBC final featherweight eliminator)\n  * Yuma Kojo vs. TBA (6-round bout\, featherweights)\n  * Sota Nakayama vs. TBA (6-round bout\, featherweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270111T120000Z
 DTSTART:20270111T070000Z
@@ -403,10 +403,10 @@ SUMMARY:San Antonio Snipers vs. Phoenix Fury [Stream: YouTube]
 UID:20260801-san-antonio-snipers-vs-phoenix-fury-20260801@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Coca-Cola Arena\, Dubai\, Dubai\, United Arab Emirates\nTelevised on: Prime Video PPV (United States)\, DAZN PPV (United States)\nStart: 08:00 AM CT\nSource: BoxingScene.com
-DTEND:20261224T190000Z
-DTSTART:20261224T140000Z
-SUMMARY:Jake Paul vs. Cédric Doumbé [TV: Prime Video PPV (United States)\, DAZN PPV (United States)]
+DESCRIPTION:Date: Thursday\, December 24\, 2026\nLocation: Coca-Cola Arena\, Dubai\, Dubai\, United Arab Emirates\nTelevised on: DAZN & Prime Video\nStart: 01:00 PM CT\nSource: BoxingScene.com
+DTEND:20261225T000000Z
+DTSTART:20261224T190000Z
+SUMMARY:Jake Paul vs. Cédric Doumbé [TV: DAZN & Prime Video]
 UID:20261224-jake-paul-vs-c-dric-doumb@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -417,7 +417,7 @@ SUMMARY:Las Vegas Hustle vs. Philadelphia Smoke [Stream: YouTube]
 UID:20260411-las-vegas-hustle-vs-philadelphia-smoke-20260411@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: Copper Box Arena\nStart: 01:00 PM CT\nResults:\n  Adam Azim DEF. Gabriel Valenzuela - Unanimous Decision\n  Francesca Hennessy DEF. Johanna Wonyou - Unanimous Decision\n  Frazer Clarke DEF. Dan Garber - KO In Round 2\n  Elliot Whale DEF. Bobby Faulkner - Unanimous Decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: Copper Box Arena\nStart: 01:00 PM CT\nResults:\n  Adam Azim DEF. Gabriel Valenzuela - Unanimous decision\n  Francesca Hennessy DEF. Johanna Wonyou - Unanimous decision\n  Frazer Clarke DEF. Dan Garber - KO in round 2\n  Elliot Whale DEF. Bobby Faulkner - Unanimous decision\nSource: BoxingScene.com
 DTEND:20261205T000000Z
 DTSTART:20261204T190000Z
 SUMMARY:Adam Azim DEF. Gabriel Valenzuela
@@ -431,7 +431,7 @@ SUMMARY:Kazuto Ioka vs. Reymart Gaballo [TV: U-NEXT (Japan only)]
 UID:20261231-kazuto-ioka-reymart-gaballo@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: Coliseo Ruben Rodriguez\nStart: 07:00 PM CT\nResults:\n  Stephanie Pineiro DEF. Litzy Vazquez - Unanimous Decision\n  Joshua Pagan DEF. Orlando Gonzalez - Knockout\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: Coliseo Ruben Rodriguez\nStart: 07:00 PM CT\nResults:\n  Stephanie Pineiro DEF. Litzy Vazquez - Unanimous decision\n  Joshua Pagan DEF. Orlando Gonzalez - Knockout\nSource: BoxingScene.com
 DTEND:20261206T060000Z
 DTSTART:20261206T010000Z
 SUMMARY:Stephanie Pineiro DEF. Litzy Vazquez
@@ -473,12 +473,6 @@ SUMMARY:John Cantrell vs. Dimar Ortuz
 UID:20270109-john-cantrell-dimar-ortuz@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DESCRIPTION:Date: Friday\, January 08\, 2027\nLocation: Mad Fight Stadium\, San Sebastián de los Reyes\, Community of Madrid\, Spain\nTelevised on: not announced yet\nStart: time TBC\nMain Event: José Luis Navarro Jr. vs. Kamil Kuzdzien (Super Middleweight\, EBU European Super Middleweight)\nUndercard:\n  * Cintia Sánchez vs. Jazmín Gala Villarino (Women'S Minimumweight\, WBA Gold Women's Minimumweight)\nSource: FightNews.com
-SUMMARY:José Luis Navarro Jr. vs Kamil Kuzdzien
-UID:20270108-jos-luis-navarro-jr-kamil-kuzdzien@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Sunday\, March 29\, 2026\nLocation: Roadrunner Boston\, 89 Guest St\, Boston\, MA 02135\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260330T050000Z
 DTSTART:20260330T000000Z
@@ -500,7 +494,7 @@ SUMMARY:Aisha Kamaleldin vs Sothita Sitthichai
 UID:20261223-aisha-kamaleldin-sothita-sitthichai@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Salle Des Etoiles Monte-Carlo Sporting\nStart: 12:00 PM CT\nResults:\n  George Liddard DEF. Michel Soro - TKO In Round 12\n  Moussa Gholam DEF. Josh Padley - TKO In Round 5\n  Junaid Bostan DEF. Ishmael Davis - Split Decision\n  Brandon Mosqueda DEF. Xu Can - TKO In Round 8\n  Leo Atang DEF. Mateus Munhoz da Penha - TKO In Round 2\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Salle Des Etoiles Monte-Carlo Sporting\nStart: 12:00 PM CT\nResults:\n  George Liddard DEF. Michel Soro - TKO in round 12\n  Moussa Gholam DEF. Josh Padley - TKO in round 5\n  Junaid Bostan DEF. Ishmael Davis - Split decision\n  Brandon Mosqueda DEF. Xu Can - TKO in round 8\n  Leo Atang DEF. Mateus Munhoz da Penha - TKO in round 2\nSource: BoxingScene.com
 DTEND:20261212T230000Z
 DTSTART:20261212T180000Z
 SUMMARY:George Liddard DEF. Michel Soro
@@ -556,7 +550,7 @@ SUMMARY:LA Elite vs. Nashville Smash [Stream: YouTube]
 UID:20260426-la-elite-vs-nashville-smash-20260426@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: UMMC Arena\nStart: 10:15 AM CT\nResults:\n  Dmitry Bivol DEF. Callum Smith - Unanimous Decision\n  Sharabutdin Ataev DEF. Albert Ramirez - KO In Round 12\n  Vadim Tukov DEF. Lucas Bastida - TKO In Round 5\n  Bakhram Murtazaliev DEF. Johan Gonzalez - TKO In Round 5\n  Denis Savitskiy DEF. Keivan Safari - TKO In Round 5\n  Ruslan Nikitin DEF. Magomed Tinovasov - Unanimous Decision\n  Almaz Orozbekov DEF. Mikhail Tarkhanov - Unanimous Decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: UMMC Arena\nStart: 10:15 AM CT\nResults:\n  Dmitry Bivol DEF. Callum Smith - Unanimous decision\n  Sharabutdin Ataev DEF. Albert Ramirez - KO in round 12\n  Vadim Tukov DEF. Lucas Bastida - TKO in round 5\n  Bakhram Murtazaliev DEF. Johan Gonzalez - TKO in round 5\n  Denis Savitskiy DEF. Keivan Safari - TKO in round 5\n  Ruslan Nikitin DEF. Magomed Tinovasov - Unanimous decision\n  Almaz Orozbekov DEF. Mikhail Tarkhanov - Unanimous decision\nSource: BoxingScene.com
 DTEND:20261212T211500Z
 DTSTART:20261212T161500Z
 SUMMARY:Dmitry Bivol DEF. Callum Smith
@@ -605,7 +599,7 @@ SUMMARY:Nashville Smash vs. Atlanta Attack [Stream: YouTube]
 UID:20260612-nashville-smash-vs-atlanta-attack-20260612@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: The Halls\nStart: 09:00 PM CT\nResults:\n  Conah Walker DEF. Alexis Rocha - KO In Round 2\n  Tiah-Mai Ayton DEF. Tori-Ellis Willetts - TKO In Round 10\n  Louie Ward DEF. James Francis - TKO In Round 4\n  Harley Burrows DEF. Giulio Fiorillo - TKO In Round 2\n  William Crolla DEF. Billy Stanbury - TKO In Round 2\n  Galal Yafai DEF. Eduardo Ajito - TKO In Round 5\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, December 05\, 2026\nLocation: The Halls\nStart: 09:00 PM CT\nResults:\n  Conah Walker DEF. Alexis Rocha - KO in round 2\n  Tiah-Mai Ayton DEF. Tori-Ellis Willetts - TKO in round 10\n  Louie Ward DEF. James Francis - TKO in round 4\n  Harley Burrows DEF. Giulio Fiorillo - TKO in round 2\n  William Crolla DEF. Billy Stanbury - TKO in round 2\n  Galal Yafai DEF. Eduardo Ajito - TKO in round 5\nSource: BoxingScene.com
 DTEND:20261206T080000Z
 DTSTART:20261206T030000Z
 SUMMARY:Conah Walker DEF. Alexis Rocha
@@ -640,7 +634,7 @@ SUMMARY:Nashville Smash vs. Boston Butchers [Stream: YouTube]
 UID:20260523-nashville-smash-vs-boston-butchers-20260523@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, November 28\, 2026\nLocation: Brøndby Hallen\nStart: 09:00 PM CT\nResults:\n  Mikkel Kessler DEF. Bernard Joseph - Unanimous Decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Saturday\, November 28\, 2026\nLocation: Brøndby Hallen\nStart: 09:00 PM CT\nResults:\n  Mikkel Kessler DEF. Bernard Joseph - Unanimous decision\nSource: BoxingScene.com
 DTEND:20261129T080000Z
 DTSTART:20261129T030000Z
 SUMMARY:Mikkel Kessler DEF. Bernard Joseph
@@ -682,7 +676,7 @@ SUMMARY:Philadelphia Smoke vs. Miami Assassins [Stream: YouTube]
 UID:20260830-philadelphia-smoke-vs-miami-assassins-20260830@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Sunday\, November 29\, 2026\nLocation: Ryogoku Kokugikan\nStart: 09:00 PM CT\nResults:\n  David Jimenez DEF. Seigo Yuri Akui - Unanimous Decision\n  Riku Masuda DEF. Seiya Tsutsumi - Unanimous Decision\n  Kenshiro Teraji DEF. Jassiel Ramon Amador Gamez - KO In Round 5\nSource: BoxingScene.com
+DESCRIPTION:Date: Sunday\, November 29\, 2026\nLocation: Ryogoku Kokugikan\nStart: 09:00 PM CT\nResults:\n  David Jimenez DEF. Seigo Yuri Akui - Unanimous decision\n  Riku Masuda DEF. Seiya Tsutsumi - Unanimous decision\n  Kenshiro Teraji DEF. Jassiel Ramon Amador Gamez - KO in round 5\nSource: BoxingScene.com
 DTEND:20261130T080000Z
 DTSTART:20261130T030000Z
 SUMMARY:David Jimenez DEF. Seigo Yuri Akui
