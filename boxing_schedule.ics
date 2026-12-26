@@ -95,10 +95,16 @@ SUMMARY:Devin Haney DEF. Liam Paro
 UID:20261219-devin-haney-vs-liam-paro@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Wednesday\, February 17\, 2027\nLocation: Cabaret du Casino de Montréal\, Montreal\, Canada\nTelevised on: not announced yet\nStart: 06:00 PM CT\nMain Event: Alexis Barriere vs. TBA (10-round bout\, heavyweights. Venue show start)\nUndercard:\n  * Marie-Pier Houle vs. TBA (8-round bout\, female junior middleweights)\n  * Loick Lahaie vs. TBA (8-round bout\, junior middleweights)\n  * Omar Alieh vs. TBA (6-round bout\, welterweights)\n  * Brandon Poulard vs. TBA (6-round bout\, junior middleweights)\n  * Alessia Mansueto vs. TBA\n  * Jerome Feujio vs. TBA\n  * Kirill Bazhenov vs. TBA\n  * Junior Petanqui vs. TBA\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20270218T050000Z
-DTSTART:20270218T000000Z
-SUMMARY:Alexis Barriere vs. TBA
+DTSTART;VALUE=DATE:20270227
+DESCRIPTION:Date: Saturday\, February 27\, 2027\nLocation: Copper Box Arena\, London\, England\, U.K.\nTelevised on: Paramount+\nStart: time TBC\nMain Event: |nickname1 = vs. |nickname2 =\nUndercard:\n  * Martin Bakole vs. TBA (Heavyweight\, 10 rounds)\n  * Johnny Fisher vs. TBA (Heavyweight\, 10 rounds)\n  * Lucas Roehrig vs. TBA (Cruiserweight\, 8 rounds)\n  * Kayla Allen vs. TBA (Super Lightweight\, 6 rounds)\n  * Vinnie Kemp vs. TBA (Middleweight\, 4 rounds)\n  * Fred Pullen vs. TBA (Lightweight\, 4 rounds)\nSource: Wikipedia.org
+SUMMARY:Zuffa Boxing 17: |nickname1 = vs. |nickname2 = [TV: Paramount+]
+UID:20270227-nickname1-nickname2@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Wednesday\, February 17\, 2027\nLocation: Cabaret du Casino de Montréal\, Montreal\, Canada\nTelevised on: RDS (Canada)\nStart: time TBC\nMain Event: Alexis Barriere vs. TBA (10-round bout\, heavyweights. RDS broadcast start unconfirmed. Confirmed starts: venue show)\nUndercard:\n  * Marie-Pier Houle vs. TBA (8-round bout\, female junior middleweights)\n  * Loick Lahaie vs. TBA (8-round bout\, junior middleweights)\n  * Omar Alieh vs. TBA (6-round bout\, welterweights)\n  * Brandon Poulard vs. TBA (6-round bout\, junior middleweights)\n  * Alessia Mansueto vs. TBA\n  * Jerome Feujio vs. TBA\n  * Kirill Bazhenov vs. TBA\n  * Junior Petanqui vs. TBA\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270218T080000Z
+DTSTART:20270218T030000Z
+SUMMARY:Alexis Barriere vs. TBA [TV: RDS (Canada)]
 UID:20270217-alexis-barriere-tba@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -179,9 +185,9 @@ SUMMARY:Caroline Dubois vs. Stephanie Han [TV: ESPN (US)\, Sky Sports (UK)]
 UID:20270220-caroline-dubois-stephanie-han@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, January 23\, 2027\nLocation: Forum Horsens\, Horsens\, Denmark\nTelevised on: DAZN\nStart: 12:00 PM CT\nMain Event: Janibek Alimkhanuly vs. Jacob Bank (12-round bout\, vacant WBO super middleweight championship at stake. Show starts)\nUndercard:\n  * Linn Sandstrom vs. TBA (10-round bout\, female flyweights)\n  * Thorbjorn Boudigaard vs. Jordan Thompson (8-round bout\, heavyweights)\n  * Ahmad El Ahmad vs. Azaad Nasir (8-round bout\, junior lightweights)\n  * Morten Givskov vs. TBA (6-round bout\, heavyweights)\n  * Dao Atthapon Srimueang vs. TBA (4-round bout\, lightweights)\n  * Cristinel Costel Mazareanu vs. TBA (4-round bout\, middleweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20270123T230000Z
-DTSTART:20270123T180000Z
+DESCRIPTION:Date: Saturday\, January 23\, 2027\nLocation: Forum Horsens\, Horsens\, Denmark\nTelevised on: DAZN\nStart: time TBC\nMain Event: Janibek Alimkhanuly vs. Jacob Bank (12-round bout\, vacant WBO super middleweight championship at stake. DAZN start unconfirmed. Confirmed starts: venue show)\nUndercard:\n  * Linn Sandstrom vs. TBA (10-round bout\, female flyweights)\n  * Thorbjorn Boudigaard vs. Jordan Thompson (8-round bout\, heavyweights)\n  * Ahmad El Ahmad vs. Azaad Nasir (8-round bout\, junior lightweights)\n  * Morten Givskov vs. TBA (6-round bout\, heavyweights)\n  * Dao Atthapon Srimueang vs. TBA (4-round bout\, lightweights)\n  * Cristinel Costel Mazareanu vs. TBA (4-round bout\, middleweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270124T080000Z
+DTSTART:20270124T030000Z
 SUMMARY:Janibek Alimkhanuly vs. Jacob Bank [TV: DAZN]
 UID:20270123-janibek-alimkhanuly-jacob-bank@boxing-calendar
 END:VEVENT
@@ -283,7 +289,7 @@ SUMMARY:Hebert Conceicao Sousa DEF. Isaias Lucero
 UID:20261212-hebert-conceicao-sousa-vs-isaias-lucero@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Tuesday\, March 09\, 2027\nLocation: Tokyo Dome\, Tokyo\, Japan\nTelevised on: Netflix\nStart: time TBC\nMain Event: Naoya Inoue vs. Bruce Carrington (12-round bout\, WBC featherweight championship held by Carrington. Confirmed starts: scheduled venue show)\nUndercard:\n  * Takuma Inoue vs. TBA (12-round bout\, WBC bantamweight championship held by Inoue)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DESCRIPTION:Date: Tuesday\, March 09\, 2027\nLocation: Tokyo Dome\, Tokyo\, Japan\nTelevised on: Netflix\nStart: time TBC\nMain Event: Naoya Inoue vs. Bruce Carrington (12-round bout\, WBC featherweight championship held by Carrington. Confirmed starts: first bout)\nUndercard:\n  * Takuma Inoue vs. TBA (12-round bout\, WBC bantamweight championship held by Inoue)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270310T080000Z
 DTSTART:20270310T030000Z
 SUMMARY:Naoya Inoue vs. Bruce Carrington [TV: Netflix]
@@ -353,10 +359,9 @@ SUMMARY:Philadelphia Smoke vs. NYC Attitude [Stream: YouTube]
 UID:20260726-philadelphia-smoke-vs-nyc-attitude-20260726@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270205
 DESCRIPTION:Date: Friday\, February 05\, 2027\nLocation: Borgata Event Center\, Atlantic City\, New Jersey\nTelevised on: Paramount+\, Sky Sports (UK and Ireland)\nStart: time TBC\nMain Event: Richardson Hitchins vs. Julian Rodriguez (10-round bout\, welterweights. Confirmed starts: Paramount+ main card)\nUndercard:\n  * Jalil Hackett vs. Serhii Bohachuk (10-round bout\, middleweights)\n  * Andreas Katzourakis vs. Leo Ruiz (10-round bout\, middleweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20270206T080000Z
-DTSTART:20270206T030000Z
-SUMMARY:Richardson Hitchins vs. Julian Rodriguez [TV: Paramount+\, Sky Sports (UK and Ireland)]
+SUMMARY:Zuffa Boxing 16: Richardson Hitchins vs. Julian Rodriguez [TV: Paramount+\, Sky Sports (UK and Ireland)]
 UID:20270205-richardson-hitchins-julian-rodriguez@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -499,9 +504,9 @@ SUMMARY:Miami Assassins vs. Dallas Enforcers [Stream: YouTube]
 UID:20260328-miami-assassins-vs-dallas-enforcers-20260328@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: The Hall at Live! Casino & Hotel Maryland\, Hanover\, Maryland\nTelevised on: not announced yet\nStart: 05:00 PM CT\nMain Event: Dave Whitmire vs. TBA (8-round bout\, welterweights. First bell)\nUndercard:\n  * Travon Marshall vs. TBA (6-round bout\, junior middleweights)\n  * Mehki Phillips vs. TBA (8-round bout\, lightweights)\n  * Stephaun Hopps vs. TBA (6-round bout\, super middleweight﻿s)\n  * ﻿Sulaiman Segawa vs. TBA (8-round bout\, featherweight﻿s)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20270117T040000Z
-DTSTART:20270116T230000Z
+DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: The Hall at Live! Casino & Hotel Maryland\, Hanover\, Maryland\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Dave Whitmire vs. TBA (8-round bout\, welterweights. Confirmed starts: first bout)\nUndercard:\n  * Travon Marshall vs. TBA (6-round bout\, junior middleweights)\n  * Mehki Phillips vs. TBA (8-round bout\, lightweights)\n  * Stephaun Hopps vs. TBA (6-round bout\, super middleweight﻿s)\n  * ﻿Sulaiman Segawa vs. TBA (8-round bout\, featherweight﻿s)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270117T080000Z
+DTSTART:20270117T030000Z
 SUMMARY:Dave Whitmire vs. TBA
 UID:20270116-dave-whitmire-tba@boxing-calendar
 END:VEVENT
@@ -590,10 +595,9 @@ SUMMARY:Junto Nakatani vs. Ramon Cardenas [TV: DAZN]
 UID:20270214-junto-nakatani-ramon-cardenas@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270129
 DESCRIPTION:Date: Friday\, January 29\, 2027\nLocation: The Chelsea at The Cosmopolitan of Las Vegas\, Nevada\nTelevised on: Paramount+\, Sky Sports\nStart: time TBC\nMain Event: Edgar Berlanga vs. Connor Coyle (10-round bout\, super middleweights. Confirmed starts: Paramount+ main card)\nUndercard:\n  * Andy Hiraoka vs. Ricardo Salas (10-round bout\, welterweights)\n  * Cain Sandoval vs. Vlad Panin (10-round bout\, welterweights)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20270130T080000Z
-DTSTART:20270130T030000Z
-SUMMARY:Edgar Berlanga vs. Connor Coyle [TV: Paramount+\, Sky Sports]
+SUMMARY:Zuffa Boxing 15: Edgar Berlanga vs. Connor Coyle [TV: Paramount+\, Sky Sports]
 UID:20270129-edgar-berlanga-connor-coyle@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
