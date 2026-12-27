@@ -53,9 +53,9 @@ SUMMARY:Nashville Smash vs. Miami Assassins [Stream: YouTube]
 UID:20260531-nashville-smash-vs-miami-assassins-20260531@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, February 05\, 2027\nLocation: AVA Amphitheater\, Casino del Sol\, Tucson\, Arizona\nTelevised on: ESPN\, ESPN Deportes\nStart: 07:00 PM CT\nMain Event: Oshae Jones vs. Femke Hermans (rematch\, 10-round bout\, IBF and vacant WBC women’s junior middleweight world titles)\nUndercard:\n  * Melissa Mortensen vs. Reina Tellez (10-round bout\, WBA women’s super bantamweight championship held by Mortensen)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20270206T060000Z
-DTSTART:20270206T010000Z
+DESCRIPTION:Date: Friday\, February 05\, 2027\nLocation: AVA Amphitheater\, Casino del Sol\, Tucson\, Arizona\nTelevised on: ESPN\, ESPN Deportes\nStart: time TBC\nMain Event: Oshae Jones vs. Femke Hermans (rematch\, 10-round bout\, IBF and vacant WBC women’s junior middleweight world titles. ESPN broadcast start unconfirmed. Confirmed starts: venue show)\nUndercard:\n  * Melissa Mortensen vs. Reina Tellez (10-round bout\, WBA women’s super bantamweight championship held by Mortensen)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270206T080000Z
+DTSTART:20270206T030000Z
 SUMMARY:Oshae Jones vs. Femke Hermans [TV: ESPN\, ESPN Deportes]
 UID:20270205-oshae-jones-femke-hermans@boxing-calendar
 END:VEVENT
@@ -249,7 +249,7 @@ UID:20260327-atlanta-attack-vs-nashville-smash-20260327@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270116
-DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: M&S Bank Arena\, Liverpool\, England\, United Kingdom\nTelevised on: DAZN\nStart: time TBC\nMain Event: Molly McCann vs. Chloe Watson (Women'S Bantamweight\, Commonwealth Women's Bantamweight (vacant))\nUndercard:\n  * Joe McGrail vs. Ionut Baluta (Super Bantamweight\, WBA Continental Gold Super Bantamweight)\n  * Ibraheem Sulaimaan vs. Colm Murphy (Super Featherweight\, WBA International Super Featherweight)\n  * Tom Rafferty vs. Troy Coleman (Middleweight)\nSource: FightNews.com
+DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: M&S Bank Arena\, Liverpool\, England\, United Kingdom\nTelevised on: DAZN\nStart: time TBC\nMain Event: Molly McCann vs. Chloe Watson (Women'S Bantamweight\, Commonwealth Women's Bantamweight (vacant))\nUndercard:\n  * Joe McGrail vs. Ionut Baluta (Super Bantamweight\, WBA Continental Gold Super Bantamweight)\n  * Ibraheem Sulaimaan vs. Juanfe Gomez (Super Featherweight\, WBA International Super Featherweight)\n  * Tom Rafferty vs. TBA (Middleweight)\n  * Conner Tudsbury vs. TBA (Cruiserweight)\n  * Harley Burrows vs. TBA (Middleweight)\n  * Cameron Lewis vs. TBA\n  * Mikey Evans vs. TBA\nSource: FightNews.com
 SUMMARY:Molly McCann vs Chloe Watson [TV: DAZN]
 UID:20270116-molly-mccann-chloe-watson@boxing-calendar
 END:VEVENT
@@ -372,10 +372,10 @@ SUMMARY:Houston Hitmen vs. San Antonio Snipers [Stream: YouTube]
 UID:20260322-houston-hitmen-vs-san-antonio-snipers-20260322@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Monday\, January 11\, 2027\nLocation: Toyota Arena Tokyo\, Japan\nTelevised on: Amazon Japan (プライム・ビデオ)\nStart: time TBC\nMain Event: Tenshin Nasukawa vs. Antonio Vargas (10-round bout\, bantamweights. Confirmed starts: first bout)\nUndercard:\n  * Shokichi Iwata vs. Rene Santiago (12-round bout\, WBC/WBO/WBA junior flyweight unification)\n  * Cristobal Lorente vs. Mikito Nakano (10-round bout\, WBC final featherweight eliminator)\n  * Yuma Kojo vs. Venz Gabriel Silo (6-round bout\, featherweights)\n  * Sota Nakayama vs. Mark Anthony Burias (6-round bout\, 120 lb (54.4 kg) catchweight)\n  * Teruki Suzuki vs. Keisuke Ozawa (4-round bout\, junior featherweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DESCRIPTION:Date: Monday\, January 11\, 2027\nLocation: Toyota Arena Tokyo\, Japan\nTelevised on: Amazon Japan (プライム・ビデオ)\, ESPN KnockOut (Latin America\; Iwata–Santiago)\, WAPA Deportes (Puerto Rico\; Iwata–Santiago)\nStart: time TBC\nMain Event: Tenshin Nasukawa vs. Antonio Vargas (10-round bout\, bantamweights. Confirmed starts: first bout)\nUndercard:\n  * Shokichi Iwata vs. Rene Santiago (12-round bout\, WBC/WBO/WBA junior flyweight unification)\n  * Cristobal Lorente vs. Mikito Nakano (10-round bout\, WBC final featherweight eliminator)\n  * Yuma Kojo vs. Venz Gabriel Silo (6-round bout\, featherweights)\n  * Sota Nakayama vs. Mark Anthony Burias (6-round bout\, 120 lb (54.4 kg) catchweight)\n  * Teruki Suzuki vs. Keisuke Ozawa (4-round bout\, junior featherweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270112T080000Z
 DTSTART:20270112T030000Z
-SUMMARY:Tenshin Nasukawa vs. Antonio Vargas [TV: Amazon Japan (プライム・ビデオ)]
+SUMMARY:Tenshin Nasukawa vs. Antonio Vargas [TV: Amazon Japan (プライム・ビデオ)\, ESPN KnockOut (Latin America\; Iwata–Santiago) +1]
 UID:20270111-tenshin-nasukawa-antonio-vargas@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -518,7 +518,7 @@ SUMMARY:Miami Assassins vs. Atlanta Attack [Stream: YouTube]
 UID:20260731-miami-assassins-vs-atlanta-attack-20260731@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Thursday\, January 28\, 2027\nLocation: Cabaret du Casino de Montréal\, Montreal\, Canada\nTelevised on: DAZN\, TVA Sports\, Punching Grace\nStart: time TBC\nMain Event: Imam Khataev vs. Manuel Gallegos (10-round bout\, NABF light heavyweight title. DAZN and TVA Sports start times unconfirmed. Confirmed starts: venue show and Punching Grace)\nUndercard:\n  * Moreno Fendero vs. Ian Green (10-round bout\, super middleweights)\n  * Christopher Guerrero vs. Steve Rolls (10-round bout\, welterweights)\n  * Mehmet Unal vs. TBA (10-round bout\, light heavyweight)\n  * Thomas Chabot vs. TBA (10-round bout\, junior lightweights)\n  * Wyatt Sanford vs. TBA (8-round bout\, lightweights)\n  * Keven Beausejour vs. TBA (6-round bout\, light heavyweights)\n  * Keoma Ali vs. TBA (4-round bout\, junior lightweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DESCRIPTION:Date: Thursday\, January 28\, 2027\nLocation: Cabaret du Casino de Montréal\, Montreal\, Canada\nTelevised on: DAZN\, TVA Sports\, Punching Grace\nStart: time TBC\nMain Event: Imam Khataev vs. Manuel Gallegos (10-round bout\, NABF light heavyweight title. DAZN and TVA Sports start times unconfirmed. Confirmed starts: venue show and Punching Grace)\nUndercard:\n  * Moreno Fendero vs. Ian Green (10-round bout\, WBC continental super middleweight title)\n  * Christopher Guerrero vs. Steve Rolls (10-round bout\, 150 lb (68 kg) catchweight)\n  * Mehmet Unal vs. TBA (10-round bout\, light heavyweight)\n  * Thomas Chabot vs. TBA (10-round bout\, junior lightweights)\n  * Wyatt Sanford vs. TBA (8-round bout\, lightweights)\n  * Keven Beausejour vs. TBA (6-round bout\, light heavyweights)\n  * Keoma Ali vs. TBA (4-round bout\, junior lightweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270129T080000Z
 DTSTART:20270129T030000Z
 SUMMARY:Imam Khataev vs. Manuel Gallegos [TV: DAZN\, TVA Sports +1]
@@ -643,9 +643,9 @@ SUMMARY:Las Vegas Hustle vs. LA Elite [Stream: YouTube]
 UID:20260619-las-vegas-hustle-vs-la-elite-20260619@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, March 06\, 2027\nLocation: AO Arena\, Manchester\, England\nTelevised on: DAZN (PPV)\nStart: 01:00 PM CT\nMain Event: Chris Eubank Jr. vs. Kell Brook\nSource: BoxingNews24.com
-DTEND:20270307T000000Z
-DTSTART:20270306T190000Z
+DESCRIPTION:Date: Saturday\, March 06\, 2027\nLocation: AO Arena\, Manchester\, England\nTelevised on: DAZN (PPV)\nStart: 02:00 PM CT\nMain Event: Chris Eubank Jr. vs. Kell Brook\nSource: BoxingNews24.com
+DTEND:20270307T010000Z
+DTSTART:20270306T200000Z
 SUMMARY:Chris Eubank Jr. vs. Kell Brook [TV: DAZN (PPV)]
 UID:20270306-chris-eubank-jr-kell-brook@boxing-calendar
 END:VEVENT
