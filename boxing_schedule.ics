@@ -11,6 +11,13 @@ SUMMARY:William Zepeda vs. Jadier Herrera [TV: DAZN]
 UID:20270313-william-zepeda-jadier-herrera@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Tuesday\, January 05\, 2027\nLocation: DISTRITO T-Mobile\, San Juan\, Puerto Rico\nTelevised on: DAZN\nStart: time TBC\nMain Event: Sa’Rai Brown-El vs. Gloria Munguilla (6-round bout\, women’s junior flyweights. Confirmed starts: showcase coverage)\nUndercard:\n  * Yadriel Caban Gerena vs. Mario Lavegar (4-round bout\, junior bantamweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270106T080000Z
+DTSTART:20270106T030000Z
+SUMMARY:Sa’Rai Brown-El vs. Gloria Munguilla [TV: DAZN]
+UID:20270105-sa-rai-brown-el-gloria-munguilla@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, May 29\, 2026\nLocation: Utah Tech University - Burns Arena\, 225 S Univ Ave\, St. George\, UT 84770\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260530T050000Z
 DTSTART:20260530T000000Z
@@ -241,9 +248,10 @@ SUMMARY:Atlanta Attack vs. Nashville Smash [Stream: YouTube]
 UID:20260327-atlanta-attack-vs-nashville-smash-20260327@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: M&S Bank Arena\, Liverpool\, England\, United Kingdom\nTelevised on: DAZN\nStart: time TBC\nMain Event: Molly McCann vs. Chloe Watson (Women'S Bantamweight\, Commonwealth Women's Bantamweight (vacant))\nUndercard:\n  * Joe McGrail vs. Ionut Baluta (Super Bantamweight\, WBA Continental Gold Super Bantamweight)\n  * Ibraheem Sulaimaan vs. Juanfe Gomez (Super Featherweight\, WBA International Super Featherweight)\n  * Tom Rafferty vs. TBA (Middleweight)\n  * Conner Tudsbury vs. TBA (Cruiserweight)\n  * Harley Burrows vs. TBA (Middleweight)\n  * Cameron Lewis vs. TBA\n  * Mikey Evans vs. TBA\nSource: FightNews.com
-SUMMARY:Molly McCann vs Chloe Watson [TV: DAZN]
+DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: M&S Bank Arena\, Liverpool\, England\, United Kingdom\nTelevised on: DAZN\nStart: 02:00 PM CT\nMain Event: Molly McCann vs. Chloe Watson (10-round bout\, vacant Commonwealth women’s bantamweight title)\nUndercard:\n  * Joe McGrail vs. Ionut Baluta (10-round bout\, WBA Continental Gold junior featherweight title)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270117T010000Z
+DTSTART:20270116T200000Z
+SUMMARY:Molly McCann vs. Chloe Watson [TV: DAZN]
 UID:20270116-molly-mccann-chloe-watson@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -456,11 +464,24 @@ SUMMARY:Boston Butchers vs. Phoenix Fury [Stream: YouTube]
 UID:20260329-boston-butchers-vs-phoenix-fury-20260329@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Thursday\, February 25\, 2027\nLocation: Cabaret du Casino de Montréal\, Montreal\, Canada\nTelevised on: DAZN\, TVA Sports\, Punching Grace\nStart: 05:30 PM CT\nMain Event: Jhon Orobio vs. TBA\nUndercard:\n  * Dzmitry Asanau vs. TBA\n  * lightweights\n  * Avery Martin-Duval vs. TBA\n  * Nickenson Denis vs. TBA\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270226T043000Z
+DTSTART:20270225T233000Z
+SUMMARY:Jhon Orobio vs. TBA [TV: DAZN\, TVA Sports +1]
+UID:20270225-jhon-orobio-tba@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, March 21\, 2026\nLocation: Thunder Studios\, 20434 S Santa Fe Ave\, Long Beach\, CA 90810\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260322T050000Z
 DTSTART:20260322T000000Z
 SUMMARY:LA Elite vs. Las Vegas Hustle [Stream: YouTube]
 UID:20260321-la-elite-vs-las-vegas-hustle-20260321@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270128
+DESCRIPTION:Date: Thursday\, January 28\, 2027\nLocation: The Fortitude Music Hall\, Brisbane\, Queensland\, Australia\nTelevised on: not announced yet\nStart: time TBC\nMain Event: Taylah Gentzen vs. Martina Righi (Women'S Super Featherweight\, 10 rounds\, IBF Interim Women's Super Featherweight)\nSource: FightNews.com
+SUMMARY:Taylah Gentzen vs Martina Righi
+UID:20270128-taylah-gentzen-martina-righi@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, December 12\, 2026\nLocation: Salle Des Etoiles Monte-Carlo Sporting\nStart: 12:00 PM CT\nResults:\n  George Liddard DEF. Michel Soro - TKO in round 12\n  Moussa Gholam DEF. Josh Padley - TKO in round 5\n  Junaid Bostan DEF. Ishmael Davis - Split decision\n  Brandon Mosqueda DEF. Xu Can - TKO in round 8\n  Leo Atang DEF. Mateus Munhoz da Penha - TKO in round 2\nSource: BoxingScene.com
@@ -476,7 +497,7 @@ SUMMARY:Neeraj Goyat vs. Anthony Pettis
 UID:20270123-neeraj-goyat-anthony-pettis@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, February 05\, 2027\nLocation: Brighton Centre\, Brighton\, England\nTelevised on: DAZN\nStart: 02:00 PM CT\nMain Event: Harlem Eubank vs. Greg Outlaw (10-round bout\, welterweights)\nSource: BoxingNews24.com
+DESCRIPTION:Date: Friday\, February 05\, 2027\nLocation: Brighton Centre\, Brighton\, England\nTelevised on: DAZN\nStart: 02:00 PM CT\nMain Event: Harlem Eubank vs. Greg Outlaw (10-round bout\, welterweights)\nUndercard:\n  * Aaron Prospere vs. Connor Gray (10-round bout\, English junior welterweight title)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270206T010000Z
 DTSTART:20270205T200000Z
 SUMMARY:Harlem Eubank vs. Greg Outlaw [TV: DAZN]
@@ -546,6 +567,13 @@ SUMMARY:Las Vegas Hustle vs. LA Elite [Stream: YouTube]
 UID:20260802-las-vegas-hustle-vs-la-elite-20260802@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Sunday\, January 03\, 2027\nLocation: Hard Rock Live\, Hollywood\, Florida\, USA\nTelevised on: CombatVisionTV\nStart: 03:00 PM CT\nMain Event: Armando Martínez Rabí vs. Eridson García (12-round bout\, WBA lightweight title eliminator. Confirmed starts: first bout and free CVTV stream)\nUndercard:\n  * Jahyden Britton vs. Samuel Moses (10-round bout\, WBA NABA super middleweight title)\n  * Yosdiel Napoles vs. Kevin Piedrahita (8-round bout\, lightweights)\n  * Jean Baptiste Gabriel vs. Jeff Souffrant (6-round bout\, junior middleweights)\n  * Jose Cortes vs. Armondo Reeves (4-round bout\, light heavyweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270104T020000Z
+DTSTART:20270103T210000Z
+SUMMARY:Armando Martínez Rabí vs. Eridson García [TV: CombatVisionTV]
+UID:20270103-armando-mart-nez-rab-eridson-garc-a@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, February 06\, 2027\nLocation: The O2\, London\, England\nTelevised on: DAZN\nStart: 02:00 PM CT\nMain Event: Moses Itauma vs. Arslanbek Makhmudov\nUndercard:\n  * Jono Carroll vs. Royston Barney-Smith\n  * IBO super featherweight title\n  * Hamzah Sheeraz vs. Shakiel Thompson\n  * super middleweights\n  * Constantin Ursu vs. Ben Crocker\n  * British and Commonwealth welterweight titles\n  * Arbnor Jashari vs. Sonny Hardy\n  * super featherweights\n  * Tony Curtis Jr. vs. Matt McHale\n  * British and Commonwealth super flyweight titles\n  * Harvey Smith vs. Quaise Khademi\n  * British and Commonwealth bantamweight titles\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270207T010000Z
 DTSTART:20270206T200000Z
@@ -567,7 +595,7 @@ SUMMARY:Philadelphia Smoke vs. NYC Attitude [Stream: YouTube]
 UID:20260320-philadelphia-smoke-vs-nyc-attitude-20260320@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Wednesday\, December 30\, 2026\nLocation: Sound Board at MotorCity Casino Hotel\, Detroit\, Michigan\, United States\nTelevised on: not announced yet\nStart: 06:00 PM CT\nMain Event: Ryan Zempoaltecatl vs. Alex Martin\nUndercard:\n  * Brandon Wilcox vs. Jeremiah Simmons\n  * Marlon Harrington vs. Andre Sherard (Middleweight)\n  * Tristin Canada vs. Marcus Maulding (Heavyweight)\n  * David McPherson vs. Quentin Campbell (Heavyweight)\n  * Yu'Shore Williams vs. Jalen Woodmore (Super Bantamweight)\n  * Joshua Owen vs. Shawn Moore (Super Middleweight)\n  * Nick Daniels vs. Keaten Gatzmer (Super Featherweight)\n  * Gavyn Geck vs. Davonte Conley (Super Welterweight)\n  * Taylor Moore vs. Duvai Gibbs\n  * Charles Cross vs. Tyler Scott (Cruiserweight)\n  * Tyler James vs. Nasir Alguarelles-Smith\n  * Nataly Zempoaltecatl vs. Tarrethia Dixon (Women'S Bantamweight)\nSource: FightNews.com
+DESCRIPTION:Date: Wednesday\, December 30\, 2026\nLocation: Sound Board at MotorCity Casino Hotel\, Detroit\, Michigan\, United States\nTelevised on: not announced yet\nStart: 06:00 PM CT\nMain Event: Ryan Zempoaltecatl vs. Alex Martin (Welterweight\, 6 rounds)\nUndercard:\n  * Brandon Wilcox vs. Jeremiah Simmons\n  * Marlon Harrington vs. Andre Sherard (Middleweight)\n  * Tristin Canada vs. Marcus Maulding (Heavyweight)\n  * David McPherson vs. Quentin Campbell (Heavyweight)\n  * Yu'Shore Williams vs. Jalen Woodmore (Super Bantamweight)\n  * Joshua Owen vs. Shawn Moore (Super Middleweight)\n  * Nick Daniels vs. Keaten Gatzmer (Super Featherweight)\n  * Gavyn Geck vs. Davonte Conley (Super Welterweight)\n  * Taylor Moore vs. Duvai Gibbs\n  * Charles Cross vs. Tyler Scott (Cruiserweight)\n  * Tyler James vs. Nasir Alguarelles-Smith\n  * Nataly Zempoaltecatl vs. Tarrethia Dixon (Women'S Bantamweight)\nSource: FightNews.com
 DTEND:20261231T050000Z
 DTSTART:20261231T000000Z
 SUMMARY:Night of Knockouts XLV
@@ -596,7 +624,7 @@ UID:20270214-junto-nakatani-ramon-cardenas@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270129
-DESCRIPTION:Date: Friday\, January 29\, 2027\nLocation: The Chelsea at The Cosmopolitan of Las Vegas\, Nevada\nTelevised on: Paramount+\, Sky Sports\nStart: time TBC\nMain Event: Edgar Berlanga vs. Connor Coyle (10-round bout\, super middleweights. Confirmed starts: Paramount+ main card)\nUndercard:\n  * Andy Hiraoka vs. Ricardo Salas (10-round bout\, welterweights)\n  * Cain Sandoval vs. Vlad Panin (10-round bout\, welterweights)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DESCRIPTION:Date: Friday\, January 29\, 2027\nLocation: The Chelsea at The Cosmopolitan of Las Vegas\, Nevada\nTelevised on: Paramount+\, Sky Sports\nStart: time TBC\nMain Event: Edgar Berlanga vs. Connor Coyle (10-round bout\, super middleweights. Confirmed starts: venue prelims)\nUndercard:\n  * Andy Hiraoka vs. Ricardo Salas (10-round bout\, welterweights)\n  * Cain Sandoval vs. Vlad Panin (10-round bout\, welterweights)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 SUMMARY:Zuffa Boxing 15: Edgar Berlanga vs. Connor Coyle [TV: Paramount+\, Sky Sports]
 UID:20270129-edgar-berlanga-connor-coyle@boxing-calendar
 END:VEVENT
