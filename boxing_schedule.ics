@@ -25,6 +25,13 @@ SUMMARY:Las Vegas Hustle vs. Atlanta Attack [Stream: YouTube]
 UID:20260529-las-vegas-hustle-vs-atlanta-attack-20260529@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Saturday\, January 23\, 2027\nLocation: AO Arena\, Manchester\, England\, United Kingdom\nTelevised on: not announced yet\nStart: 11:30 AM CT\nMain Event: Angry Ginge vs. Gymskin\nSource: FightNews.com
+DTEND:20270123T223000Z
+DTSTART:20270123T173000Z
+SUMMARY:MisfitsMania: Angry Ginge vs Gymskin
+UID:20270123-angry-ginge-gymskin@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, April 10\, 2026\nLocation: GSH Event Center\, 9550 W Bellfort Ave\, Houston\, TX 77031\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260411T050000Z
 DTSTART:20260411T000000Z
@@ -150,6 +157,13 @@ SUMMARY:Atlanta Attack vs. Dallas Enforcers [Stream: YouTube]
 UID:20260711-atlanta-attack-vs-dallas-enforcers-20260711@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: Korakuen Hall\, Tokyo\, Tokyo\, Japan\nTelevised on: U-NEXT (JP)\nStart: 02:45 AM CT\nMain Event: Mikyo Watarai vs. Pablo Garcia Castillo (Super Lightweight\, 10 rounds\, Japanese Super Lightweight Title)\nUndercard:\n  * Riku Asai vs. Wilbert Berondo (Bantamweight\, 8 rounds)\n  * Pete Apolinar vs. Yuichiro Taka (Super Featherweight\, 10 rounds\, WBO Asia Pacific Super Featherweight)\n  * Aoi Murata vs. Satoshi Miyashita (Super Flyweight\, 8 rounds\, Japanese Youth Super Flyweight)\n  * Honoka Kano vs. Yurie Kishi (Women'S Atomweight\, 8 rounds\, OPBF Women's Atomweight)\nSource: FightNews.com
+DTEND:20270116T134500Z
+DTSTART:20270116T084500Z
+SUMMARY:Dynamic Glove on U-NEXT vol. 51: Mikyo Watarai vs Pablo Garcia Castillo [TV: U-NEXT (JP)]
+UID:20270116-mikyo-watarai-pablo-garcia-castillo@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, February 27\, 2027\nLocation: Copper Box Arena\, London\, England\nTelevised on: Sky Sports (UK and Ireland)\, Paramount+ (US and Canada)\nStart: 02:00 PM CT\nMain Event: Martin Bakole vs. TBA (10-round bout\, heavyweights\, Zuffa Boxing 17 co-headliner)\nUndercard:\n  * Johnny Fisher vs. TBA (10-round bout\, heavyweights\, co-headliner)\n  * Lucas Roehrig vs. TBA\n  * cruiserweights\n  * Kayla Allen vs. TBA\n  * Vinnie Kemp vs. TBA\n  * middleweights\n  * Fred Pullen vs. TBA\n  * lightweights\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270228T010000Z
 DTSTART:20270227T200000Z
@@ -206,10 +220,10 @@ SUMMARY:Ryan Garcia vs. Teofimo Lopez [TV: DAZN (PPV)]
 UID:20270206-ryan-garcia-teofimo-lopez@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: The Venue Riyadh Season\nNetwork: Paramount+\nStart: 09:00 PM CT\nResults:\n  Aaron McKenna DEF. Jevgenijs Aleksejevs - Unanimous decision\n  Vladyslav Sirenko DEF. Charles Martin - Unanimous decision\n  Andrew Tabiti DEF. Jack Massey - Unanimous decision\n  Zak Chelli DEF. Jesse Hart - Split decision\nSource: BoxingScene.com
+DESCRIPTION:Date: Friday\, December 04\, 2026\nLocation: The Venue Riyadh Season\nStart: 09:00 PM CT\nResults:\n  Aaron McKenna DEF. Jevgenijs Aleksejevs - Unanimous decision\n  Vladyslav Sirenko DEF. Charles Martin - Unanimous decision\n  Andrew Tabiti DEF. Jack Massey - Unanimous decision\n  Zak Chelli DEF. Jesse Hart - Split decision\nSource: BoxingScene.com
 DTEND:20261205T080000Z
 DTSTART:20261205T030000Z
-SUMMARY:Zuffa Boxing 14: Aaron McKenna DEF. Jevgenijs Aleksejevs
+SUMMARY:Aaron McKenna DEF. Jevgenijs Aleksejevs
 UID:20261204-aaron-mckenna-vs-jevgenijs-aleksejevs@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -297,9 +311,9 @@ SUMMARY:Justis Huni DEF. Jeamie 'TKV' Tshikeva
 UID:20261210-justis-huni-vs-jeamie-tshikeva@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, January 02\, 2027\nLocation: UOB LIVE\, Bangkok\, Thailand\nTelevised on: MayweatherPPV.com\nStart: time TBC\nMain Event: Floyd Mayweather vs. Matty Floyd\nUndercard:\n  * Tristan Hamm vs. PJ Brittain\n  * co-main event\n  * Kanyaphat Baonok vs. Nanfon Chandaeng (6-round bout\, flyweights)\n  * Mairmuid Duffy vs. Supharoek Roekpijit (4-round bout\, welterweights)\n  * Shakiel Iqbal vs. Nirun Baonok\n  * Prince Albert Pagara vs. Kentaro Endo (6-round bout\, super lightweights)\n  * Tinapphop Kittipayak vs. Yuttapong Seekadon (6-round bout\, super middleweights)\n  * Ivan Ognayon vs. Chilaphan Cawhayong (6-round bout\, featherweights)\nSource: BoxingNews24.com
-DTEND:20270103T080000Z
-DTSTART:20270103T030000Z
+DESCRIPTION:Date: Saturday\, January 02\, 2027\nLocation: UOB LIVE\, Bangkok\, Thailand\nTelevised on: MayweatherPPV.com\nStart: 05:00 AM CT\nMain Event: Floyd Mayweather vs. Matty Floyd\nUndercard:\n  * Tristan Hamm vs. Tommy Hayden\n  * co-main event\n  * Kanyaphat Baonok vs. Nanfon Chandaeng (6-round bout\, flyweights)\n  * Mairmuid Duffy vs. Supharoek Roekpijit (4-round bout\, welterweights)\n  * Shakiel Iqbal vs. Nirun Baonok\n  * Prince Albert Pagara vs. Kentaro Endo (6-round bout\, super lightweights)\n  * Tinapphop Kittipayak vs. Yuttapong Seekadon (6-round bout\, super middleweights)\n  * Ivan Ognayon vs. Chilaphan Cawhayong (6-round bout\, featherweights)\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270102T160000Z
+DTSTART:20270102T110000Z
 SUMMARY:Floyd Mayweather vs. Matty Floyd [TV: MayweatherPPV.com]
 UID:20270102-floyd-mayweather-matty-floyd@boxing-calendar
 END:VEVENT
@@ -311,9 +325,9 @@ SUMMARY:Anthony Cacace DEF. Nick Ball
 UID:20261219-anthony-cacace-vs-nick-ball@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, January 30\, 2027\nLocation: BleauLive Theater at Fontainebleau Las Vegas\, Nevada\nTelevised on: DAZN\nStart: time TBC\nMain Event: Lindolfo Delgado vs. Arthur Biyarslanov (12-round bout\, vacant IBF junior welterweight championship at stake. Confirmed starts: DAZN main card)\nUndercard:\n  * Albert Gonzalez vs. Sebastian Hernandez\n  * WBC featherweight final eliminator\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
-DTEND:20270131T080000Z
-DTSTART:20270131T030000Z
+DESCRIPTION:Date: Saturday\, January 30\, 2027\nLocation: BleauLive Theater at Fontainebleau Las Vegas\, Nevada\nTelevised on: DAZN\nStart: 07:00 PM CT\nMain Event: Lindolfo Delgado vs. Arthur Biyarslanov (12-round bout\, vacant IBF junior welterweight championship at stake. Confirmed starts: DAZN main card)\nUndercard:\n  * Albert Gonzalez vs. Sebastian Hernandez\n  * WBC featherweight final eliminator\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270131T060000Z
+DTSTART:20270131T010000Z
 SUMMARY:Lindolfo Delgado vs. Arthur Biyarslanov [TV: DAZN]
 UID:20270130-lindolfo-delgado-arthur-biyarslanov@boxing-calendar
 END:VEVENT
@@ -595,12 +609,6 @@ SUMMARY:Philadelphia Smoke vs. NYC Attitude [Stream: YouTube]
 UID:20260320-philadelphia-smoke-vs-nyc-attitude-20260320@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270115
-DESCRIPTION:Date: Friday\, January 15\, 2027\nLocation: Korakuen Hall\, Tokyo\, Tokyo\, Japan\nTelevised on: U-NEXT (JP)\nStart: time TBC\nMain Event: Mikyo Watarai vs. Pablo Garcia Castillo (Super Lightweight\, 10 rounds\, Japanese Super Lightweight Title)\nUndercard:\n  * Riku Asai vs. Wilbert Berondo (Bantamweight\, 8 rounds)\nSource: FightNews.com
-SUMMARY:Dynamic Glove on U-NEXT vol. 51: Mikyo Watarai vs Pablo Garcia Castillo [TV: U-NEXT (JP)]
-UID:20270115-mikyo-watarai-pablo-garcia-castillo@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Friday\, June 12\, 2026\nLocation: Nashville Municipal Auditorium\, 417 4th Ave N\, Nashville\, TN 37201\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
 DTEND:20260613T050000Z
 DTSTART:20260613T000000Z
@@ -622,8 +630,9 @@ SUMMARY:Junto Nakatani vs. Ramon Cardenas [TV: DAZN]
 UID:20270214-junto-nakatani-ramon-cardenas@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270129
-DESCRIPTION:Date: Friday\, January 29\, 2027\nLocation: The Chelsea at The Cosmopolitan of Las Vegas\, Nevada\nTelevised on: Paramount+\, Sky Sports\nStart: time TBC\nMain Event: Edgar Berlanga vs. Connor Coyle (10-round bout\, super middleweights. Confirmed starts: venue prelims)\nUndercard:\n  * Andy Hiraoka vs. Ricardo Salas (10-round bout\, welterweights)\n  * Cain Sandoval vs. Vlad Panin (10-round bout\, welterweights)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DESCRIPTION:Date: Friday\, January 29\, 2027\nLocation: The Chelsea at The Cosmopolitan of Las Vegas\, Nevada\nTelevised on: Paramount+\, Sky Sports\nStart: 08:00 PM CT\nMain Event: Edgar Berlanga vs. Connor Coyle (10-round bout\, super middleweights. Confirmed starts: venue prelims)\nUndercard:\n  * Andy Hiraoka vs. Ricardo Salas (10-round bout\, welterweights)\n  * Cain Sandoval vs. Vlad Panin (10-round bout\, welterweights)\n  * Who wins the main event?\n  * Pick your winner ↗\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
+DTEND:20270130T070000Z
+DTSTART:20270130T020000Z
 SUMMARY:Zuffa Boxing 15: Edgar Berlanga vs. Connor Coyle [TV: Paramount+\, Sky Sports]
 UID:20270129-edgar-berlanga-connor-coyle@boxing-calendar
 END:VEVENT
@@ -675,13 +684,6 @@ DTEND:20260620T050000Z
 DTSTART:20260620T000000Z
 SUMMARY:Las Vegas Hustle vs. LA Elite [Stream: YouTube]
 UID:20260619-las-vegas-hustle-vs-la-elite-20260619@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Date: Friday\, January 29\, 2027\nLocation: The Chelsea at The Cosmopolitan\, Las Vegas\, Nevada\, United States\nTelevised on: Paramount+\nStart: 08:00 PM CT\nMain Event: Andy Hiraoka vs. Ricardo Salas (Welterweight\, 10 rounds)\nUndercard:\n  * Edgar Berlanga vs. Connor Coyle (Super Middleweight\, 10 rounds)\n  * Cain Sandoval vs. Vlad Panin (Welterweight\, 10 rounds)\n  * Omar Trinidad vs. Azat Hovhannisyan (Featherweight)\nSource: FightNews.com
-DTEND:20270130T070000Z
-DTSTART:20270130T020000Z
-SUMMARY:Zuffa Boxing 15: Andy Hiraoka vs Ricardo Salas [TV: Paramount+]
-UID:20270129-andy-hiraoka-ricardo-salas@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, March 06\, 2027\nLocation: AO Arena\, Manchester\, England\nTelevised on: DAZN (PPV)\nStart: 02:00 PM CT\nMain Event: Chris Eubank Jr. vs. Kell Brook\nSource: BoxingNews24.com
