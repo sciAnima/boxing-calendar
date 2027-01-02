@@ -157,13 +157,6 @@ SUMMARY:Atlanta Attack vs. Dallas Enforcers [Stream: YouTube]
 UID:20260711-atlanta-attack-vs-dallas-enforcers-20260711@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: Korakuen Hall\, Tokyo\, Tokyo\, Japan\nTelevised on: U-NEXT (JP)\nStart: 02:45 AM CT\nMain Event: Mikyo Watarai vs. Pablo Garcia Castillo (Super Lightweight\, 10 rounds\, Japanese Super Lightweight Title)\nUndercard:\n  * Riku Asai vs. Wilbert Berondo (Bantamweight\, 8 rounds)\n  * Pete Apolinar vs. Yuichiro Taka (Super Featherweight\, 10 rounds\, WBO Asia Pacific Super Featherweight)\n  * Aoi Murata vs. Satoshi Miyashita (Super Flyweight\, 8 rounds\, Japanese Youth Super Flyweight)\n  * Honoka Kano vs. Yurie Kishi (Women'S Atomweight\, 8 rounds\, OPBF Women's Atomweight)\nSource: FightNews.com
-DTEND:20270116T134500Z
-DTSTART:20270116T084500Z
-SUMMARY:Dynamic Glove on U-NEXT vol. 51: Mikyo Watarai vs Pablo Garcia Castillo [TV: U-NEXT (JP)]
-UID:20270116-mikyo-watarai-pablo-garcia-castillo@boxing-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, February 27\, 2027\nLocation: Copper Box Arena\, London\, England\nTelevised on: Sky Sports (UK and Ireland)\, Paramount+ (US and Canada)\nStart: 02:00 PM CT\nMain Event: Martin Bakole vs. TBA (10-round bout\, heavyweights\, Zuffa Boxing 17 co-headliner)\nUndercard:\n  * Johnny Fisher vs. TBA (10-round bout\, heavyweights\, co-headliner)\n  * Lucas Roehrig vs. TBA\n  * cruiserweights\n  * Kayla Allen vs. TBA\n  * Vinnie Kemp vs. TBA\n  * middleweights\n  * Fred Pullen vs. TBA\n  * lightweights\n  * Alert me\n  * estimated card start\n  * Google Calendar\n  * Apple / Outlook\n  * Estimated card start. Saved reminders do not update automatically. Reminder help\nSource: BoxingNews24.com
 DTEND:20270228T010000Z
 DTSTART:20270227T200000Z
@@ -649,6 +642,13 @@ DTEND:20260420T050000Z
 DTSTART:20260420T000000Z
 SUMMARY:Atlanta Attack vs. Miami Assassins [Stream: YouTube]
 UID:20260419-atlanta-attack-vs-miami-assassins-20260419@boxing-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Date: Saturday\, January 16\, 2027\nLocation: Korakuen Hall\, Tokyo\, Tokyo\, Japan\nTelevised on: U-NEXT (JP)\nStart: 02:45 AM CT\nMain Event: Mikyo Watarai vs. Ryuji Ikeda (Super Lightweight\, 10 rounds\, Japanese Super Lightweight Title)\nUndercard:\n  * Riku Asai vs. Wilbert Berondo (Bantamweight\, 8 rounds)\n  * Pete Apolinar vs. Yuichiro Taka (Super Featherweight\, 10 rounds\, WBO Asia Pacific Super Featherweight)\n  * Aoi Murata vs. Satoshi Miyashita (Super Flyweight\, 8 rounds\, Japanese Youth Super Flyweight)\n  * Honoka Kano vs. Yurie Kishi (Women'S Atomweight\, 8 rounds\, OPBF Women's Atomweight)\nSource: FightNews.com
+DTEND:20270116T134500Z
+DTSTART:20270116T084500Z
+SUMMARY:Dynamic Glove on U-NEXT vol. 51: Mikyo Watarai vs Ryuji Ikeda [TV: U-NEXT (JP)]
+UID:20270116-mikyo-watarai-ryuji-ikeda@boxing-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Date: Saturday\, May 09\, 2026\nLocation: FTL War Memorial Auditorium\, 800 NE 8th St\, Fort Lauderdale\, FL 33304\nTelevised on: YouTube\nStart: 07:00 PM CT\nSource: TeamBoxingLeague.com
